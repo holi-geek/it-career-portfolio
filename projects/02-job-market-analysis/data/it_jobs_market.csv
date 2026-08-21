@@ -1,0 +1,1201 @@
+Job_ID,Job_Title,Company,Location,Key_Skills,Salary_USD,Posted_Date
+JOB-2001,AI Automation Developer,CloudPeak Labs,Mombasa,"Python, Make.com, LLM APIs, Zapier",134886,2026-05-02
+JOB-2002,BI Analyst,Savannah Systems,Mombasa,"Power BI, SQL, Excel",109131,2026-04-14
+JOB-2003,BI Analyst,Venture Digital,Kisumu,"Tableau, SQL, Python",67433,2026-07-11
+JOB-2004,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, FastAPI, LangChain",108693,2026-03-30
+JOB-2005,Data Analyst,Savannah Systems,Mombasa,"Python, Pandas, SQL",78431,2026-07-07
+JOB-2006,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",176886,2026-03-05
+JOB-2007,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",101606,2026-01-21
+JOB-2008,Data Analyst,Nairobi Data Solutions,Eldoret,"Python, SQL, Power BI, Excel",103323,2026-01-14
+JOB-2009,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Flask, SQLite",72612,2026-05-10
+JOB-2010,AI Automation Developer,Apex Innovations,Eldoret,"Make.com, Airtable, OpenAI API",128555,2026-01-08
+JOB-2011,BI Analyst,Venture Digital,Nairobi (Hybrid),"Tableau, SQL, Python",68943,2026-05-12
+JOB-2012,Junior Python Developer,Venture Digital,Remote,"Python, Flask, SQLite",79692,2026-07-10
+JOB-2013,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Flask, SQLite",107065,2026-07-09
+JOB-2014,AI Automation Developer,Venture Digital,Eldoret,"Python, Make.com, LLM APIs, Zapier",135591,2026-03-23
+JOB-2015,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",114976,2026-06-06
+JOB-2016,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",77568,2026-03-29
+JOB-2017,Data Analyst,Apex Innovations,Mombasa,"Python, Pandas, SQL",99504,2026-05-16
+JOB-2018,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, Advanced Excel",103660,2026-02-10
+JOB-2019,AI Automation Developer,TechCorp Africa,Eldoret,"Python, FastAPI, LangChain",132256,2026-02-17
+JOB-2020,AI Engineer,CloudPeak Labs,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",183335,2026-02-04
+JOB-2021,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",73773,2026-05-11
+JOB-2022,Data Analyst,CloudPeak Labs,Remote,"Python, Pandas, SQL",66910,2026-05-22
+JOB-2023,BI Analyst,TechCorp Africa,Remote,"Tableau, SQL, Python",88419,2026-06-28
+JOB-2024,Data Analyst,Apex Innovations,Kisumu,"SQL, Excel, Tableau",74820,2026-05-31
+JOB-2025,Full-Stack Web Developer,Savannah Systems,Kisumu,"React, TypeScript, Node.js, PostgreSQL",137623,2026-03-12
+JOB-2026,BI Analyst,Savannah Systems,Eldoret,"Tableau, SQL, Python",108689,2026-02-14
+JOB-2027,AI Engineer,TechCorp Africa,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",215003,2026-01-28
+JOB-2028,AI Automation Developer,Apex Innovations,Eldoret,"Python, FastAPI, LangChain",122941,2026-03-16
+JOB-2029,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Django, MySQL",129581,2026-05-09
+JOB-2030,Data Analyst,Savannah Systems,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",69474,2026-04-13
+JOB-2031,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",123748,2026-02-20
+JOB-2032,Junior Python Developer,Apex Innovations,Mombasa,"Python, Flask, SQLite",100303,2026-06-29
+JOB-2033,Data Analyst,Venture Digital,Nairobi (Hybrid),"SQL, Excel, Tableau",77675,2026-02-08
+JOB-2034,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",90080,2026-07-03
+JOB-2035,Data Analyst,Savannah Systems,Nairobi (Hybrid),"SQL, Excel, Tableau",97505,2026-02-23
+JOB-2036,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",121717,2026-05-10
+JOB-2037,Full-Stack Web Developer,Apex Innovations,Remote,"PHP, MySQL, WordPress",96919,2026-03-09
+JOB-2038,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, Advanced Excel",102157,2026-01-24
+JOB-2039,Full-Stack Web Developer,Apex Innovations,Remote,"PHP, MySQL, WordPress",98509,2026-05-19
+JOB-2040,Data Analyst,TechCorp Africa,Eldoret,"Python, Pandas, SQL",104357,2026-04-03
+JOB-2041,BI Analyst,Apex Innovations,Eldoret,"Power BI, Advanced Excel",112011,2026-05-27
+JOB-2042,Junior Python Developer,Savannah Systems,Mombasa,"Python, Django, MySQL",88227,2026-06-10
+JOB-2043,Junior Python Developer,TechCorp Africa,Mombasa,"Python, Git, PostgreSQL, FastAPI",109384,2026-06-27
+JOB-2044,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",166843,2026-05-24
+JOB-2045,Junior Python Developer,TechCorp Africa,Eldoret,"Python, Git, PostgreSQL, FastAPI",72049,2026-05-09
+JOB-2046,AI Engineer,Apex Innovations,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",149855,2026-01-09
+JOB-2047,Data Analyst,Savannah Systems,Mombasa,"Python, Pandas, SQL",64499,2026-06-01
+JOB-2048,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",152711,2026-06-13
+JOB-2049,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",122557,2026-04-09
+JOB-2050,Data Analyst,CloudPeak Labs,Remote,"SQL, Excel, Tableau",71969,2026-02-23
+JOB-2051,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Power BI, SQL, Excel",103467,2026-02-02
+JOB-2052,AI Engineer,CloudPeak Labs,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",142399,2026-05-16
+JOB-2053,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Power BI, Advanced Excel",105818,2026-04-29
+JOB-2054,AI Engineer,Venture Digital,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",196213,2026-01-08
+JOB-2055,BI Analyst,Savannah Systems,Remote,"Power BI, SQL, Excel",119045,2026-04-07
+JOB-2056,AI Automation Developer,TechCorp Africa,Kisumu,"Python, Make.com, LLM APIs, Zapier",125714,2026-01-04
+JOB-2057,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Tableau, SQL, Python",108484,2026-02-15
+JOB-2058,Full-Stack Web Developer,Venture Digital,Mombasa,"React, TypeScript, Node.js, PostgreSQL",108828,2026-01-24
+JOB-2059,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",127322,2026-07-07
+JOB-2060,Data Analyst,Apex Innovations,Kisumu,"Python, SQL, Power BI, Excel",95743,2026-06-10
+JOB-2061,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",88093,2026-02-27
+JOB-2062,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",76093,2026-05-31
+JOB-2063,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",115017,2026-01-17
+JOB-2064,Data Analyst,TechCorp Africa,Mombasa,"SQL, Excel, Tableau",100111,2026-02-08
+JOB-2065,Full-Stack Web Developer,Nairobi Data Solutions,Remote,"React, Tailwind, FastAPI, PostgreSQL",125993,2026-06-02
+JOB-2066,Full-Stack Web Developer,Apex Innovations,Remote,"React, Tailwind, FastAPI, PostgreSQL",99376,2026-02-05
+JOB-2067,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"PHP, MySQL, WordPress",79495,2026-05-22
+JOB-2068,AI Automation Developer,Savannah Systems,Eldoret,"Python, FastAPI, LangChain",90966,2026-07-10
+JOB-2069,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",169726,2026-07-09
+JOB-2070,Full-Stack Web Developer,Venture Digital,Remote,"PHP, MySQL, WordPress",131661,2026-02-18
+JOB-2071,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, Make.com, LLM APIs, Zapier",99508,2026-03-01
+JOB-2072,AI Automation Developer,Apex Innovations,Kisumu,"Make.com, Airtable, OpenAI API",134021,2026-04-19
+JOB-2073,AI Automation Developer,Venture Digital,Mombasa,"Make.com, Airtable, OpenAI API",97019,2026-04-16
+JOB-2074,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",202750,2026-01-19
+JOB-2075,AI Automation Developer,Nairobi Data Solutions,Remote,"Python, Make.com, LLM APIs, Zapier",112217,2026-04-27
+JOB-2076,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",186617,2026-05-02
+JOB-2077,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",109012,2026-05-09
+JOB-2078,Full-Stack Web Developer,CloudPeak Labs,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",83130,2026-03-17
+JOB-2079,Junior Python Developer,Savannah Systems,Kisumu,"Python, Flask, SQLite",89128,2026-01-29
+JOB-2080,AI Engineer,Apex Innovations,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",198832,2026-04-04
+JOB-2081,AI Engineer,Venture Digital,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",215435,2026-05-24
+JOB-2082,Junior Python Developer,Nairobi Data Solutions,Kisumu,"Python, Django, MySQL",96211,2026-02-02
+JOB-2083,AI Engineer,Venture Digital,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",143049,2026-03-10
+JOB-2084,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Make.com, Airtable, OpenAI API",145417,2026-05-27
+JOB-2085,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Git, PostgreSQL, FastAPI",74611,2026-01-16
+JOB-2086,Junior Python Developer,TechCorp Africa,Eldoret,"Python, Django, MySQL",70851,2026-06-01
+JOB-2087,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, Make.com, LLM APIs, Zapier",84000,2026-07-08
+JOB-2088,BI Analyst,Savannah Systems,Kisumu,"Power BI, Advanced Excel",97320,2026-06-10
+JOB-2089,Junior Python Developer,Savannah Systems,Eldoret,"Python, Git, PostgreSQL, FastAPI",113404,2026-01-12
+JOB-2090,AI Engineer,Nairobi Data Solutions,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",147350,2026-03-22
+JOB-2091,Junior Python Developer,CloudPeak Labs,Remote,"Python, Flask, SQLite",79817,2026-06-11
+JOB-2092,BI Analyst,TechCorp Africa,Eldoret,"Tableau, SQL, Python",89052,2026-04-24
+JOB-2093,Full-Stack Web Developer,Savannah Systems,Kisumu,"React, TypeScript, Node.js, PostgreSQL",135692,2026-06-13
+JOB-2094,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Django, MySQL",118816,2026-04-09
+JOB-2095,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",114911,2026-06-01
+JOB-2096,AI Engineer,CloudPeak Labs,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",140150,2026-01-13
+JOB-2097,Data Analyst,Savannah Systems,Nairobi (Hybrid),"SQL, Excel, Tableau",106352,2026-04-23
+JOB-2098,AI Engineer,Apex Innovations,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",186234,2026-01-19
+JOB-2099,Data Analyst,Apex Innovations,Eldoret,"Python, SQL, Power BI, Excel",67400,2026-05-27
+JOB-2100,AI Automation Developer,TechCorp Africa,Eldoret,"Python, FastAPI, LangChain",131934,2026-05-08
+JOB-2101,AI Automation Developer,Savannah Systems,Remote,"Make.com, Airtable, OpenAI API",88335,2026-04-27
+JOB-2102,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, TypeScript, Node.js, PostgreSQL",106667,2026-05-03
+JOB-2103,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",76167,2026-02-26
+JOB-2104,Full-Stack Web Developer,CloudPeak Labs,Remote,"PHP, MySQL, WordPress",86174,2026-05-22
+JOB-2105,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Django, MySQL",78924,2026-03-16
+JOB-2106,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Flask, SQLite",87337,2026-05-25
+JOB-2107,Full-Stack Web Developer,Venture Digital,Kisumu,"PHP, MySQL, WordPress",137856,2026-06-27
+JOB-2108,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, SQL, Excel",87556,2026-06-14
+JOB-2109,AI Engineer,Savannah Systems,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",203285,2026-05-25
+JOB-2110,Data Analyst,CloudPeak Labs,Eldoret,"SQL, Excel, Tableau",83803,2026-06-08
+JOB-2111,BI Analyst,CloudPeak Labs,Eldoret,"Tableau, SQL, Python",91790,2026-04-01
+JOB-2112,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Django, MySQL",85485,2026-07-14
+JOB-2113,Full-Stack Web Developer,CloudPeak Labs,Remote,"PHP, MySQL, WordPress",133425,2026-05-28
+JOB-2114,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",132224,2026-05-11
+JOB-2115,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",109299,2026-04-23
+JOB-2116,Data Analyst,TechCorp Africa,Kisumu,"SQL, Excel, Tableau",62105,2026-02-13
+JOB-2117,Full-Stack Web Developer,CloudPeak Labs,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",137612,2026-03-21
+JOB-2118,AI Engineer,CloudPeak Labs,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",141732,2026-06-13
+JOB-2119,BI Analyst,Savannah Systems,Eldoret,"Power BI, SQL, Excel",113529,2026-02-16
+JOB-2120,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",104597,2026-04-28
+JOB-2121,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",75975,2026-01-16
+JOB-2122,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",149703,2026-05-02
+JOB-2123,AI Automation Developer,Apex Innovations,Remote,"Python, FastAPI, LangChain",111921,2026-01-28
+JOB-2124,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",127605,2026-07-10
+JOB-2125,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",95547,2026-06-06
+JOB-2126,Full-Stack Web Developer,Venture Digital,Mombasa,"React, TypeScript, Node.js, PostgreSQL",120445,2026-03-23
+JOB-2127,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Tableau, SQL, Python",65009,2026-02-25
+JOB-2128,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",157892,2026-04-29
+JOB-2129,Data Analyst,Venture Digital,Nairobi (Hybrid),"SQL, Excel, Tableau",68415,2026-06-26
+JOB-2130,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",85309,2026-02-28
+JOB-2131,BI Analyst,TechCorp Africa,Kisumu,"Power BI, SQL, Excel",83017,2026-04-15
+JOB-2132,BI Analyst,TechCorp Africa,Kisumu,"Power BI, Advanced Excel",94189,2026-07-16
+JOB-2133,Full-Stack Web Developer,Venture Digital,Mombasa,"React, TypeScript, Node.js, PostgreSQL",98574,2026-02-22
+JOB-2134,Full-Stack Web Developer,Nairobi Data Solutions,Remote,"React, Tailwind, FastAPI, PostgreSQL",88456,2026-03-26
+JOB-2135,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",173932,2026-01-04
+JOB-2136,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",212193,2026-04-02
+JOB-2137,Junior Python Developer,Nairobi Data Solutions,Remote,"Python, Flask, SQLite",113125,2026-01-03
+JOB-2138,BI Analyst,Nairobi Data Solutions,Eldoret,"Power BI, SQL, Excel",115229,2026-05-13
+JOB-2139,AI Engineer,Venture Digital,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",208464,2026-04-22
+JOB-2140,Full-Stack Web Developer,CloudPeak Labs,Remote,"React, Tailwind, FastAPI, PostgreSQL",128682,2026-04-13
+JOB-2141,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",175393,2026-03-23
+JOB-2142,AI Engineer,Savannah Systems,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",195745,2026-02-21
+JOB-2143,Data Analyst,Venture Digital,Nairobi (Hybrid),"Python, Pandas, SQL",64637,2026-04-16
+JOB-2144,BI Analyst,TechCorp Africa,Kisumu,"Power BI, SQL, Excel",104811,2026-05-18
+JOB-2145,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",87169,2026-01-06
+JOB-2146,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"PHP, MySQL, WordPress",111586,2026-02-12
+JOB-2147,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, Advanced Excel",105118,2026-03-21
+JOB-2148,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",83271,2026-07-14
+JOB-2149,BI Analyst,CloudPeak Labs,Remote,"Power BI, SQL, Excel",76314,2026-05-27
+JOB-2150,Full-Stack Web Developer,CloudPeak Labs,Remote,"PHP, MySQL, WordPress",111668,2026-01-22
+JOB-2151,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",114144,2026-01-12
+JOB-2152,Junior Python Developer,Venture Digital,Remote,"Python, Git, PostgreSQL, FastAPI",96329,2026-02-14
+JOB-2153,BI Analyst,TechCorp Africa,Remote,"Power BI, SQL, Excel",87574,2026-05-01
+JOB-2154,AI Engineer,Venture Digital,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",172796,2026-03-22
+JOB-2155,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",84178,2026-06-29
+JOB-2156,AI Engineer,Venture Digital,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",193686,2026-03-19
+JOB-2157,Junior Python Developer,CloudPeak Labs,Remote,"Python, Flask, SQLite",85034,2026-02-25
+JOB-2158,BI Analyst,Savannah Systems,Mombasa,"Power BI, Advanced Excel",66531,2026-01-18
+JOB-2159,Junior Python Developer,Venture Digital,Mombasa,"Python, Django, MySQL",105854,2026-07-11
+JOB-2160,Data Analyst,CloudPeak Labs,Eldoret,"SQL, Excel, Tableau",61062,2026-07-04
+JOB-2161,Data Analyst,Venture Digital,Remote,"SQL, Excel, Tableau",107915,2026-01-25
+JOB-2162,Data Analyst,CloudPeak Labs,Eldoret,"Python, SQL, Power BI, Excel",102563,2026-05-18
+JOB-2163,BI Analyst,TechCorp Africa,Kisumu,"Tableau, SQL, Python",91734,2026-04-21
+JOB-2164,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",192274,2026-02-11
+JOB-2165,Data Analyst,CloudPeak Labs,Eldoret,"SQL, Excel, Tableau",108447,2026-07-06
+JOB-2166,BI Analyst,CloudPeak Labs,Kisumu,"Power BI, SQL, Excel",115612,2026-05-30
+JOB-2167,Full-Stack Web Developer,Venture Digital,Eldoret,"PHP, MySQL, WordPress",131138,2026-07-09
+JOB-2168,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",144818,2026-01-31
+JOB-2169,Full-Stack Web Developer,Apex Innovations,Remote,"React, Tailwind, FastAPI, PostgreSQL",132347,2026-03-20
+JOB-2170,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",204471,2026-06-28
+JOB-2171,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",130954,2026-05-16
+JOB-2172,Junior Python Developer,Savannah Systems,Kisumu,"Python, Git, PostgreSQL, FastAPI",76469,2026-06-03
+JOB-2173,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",169376,2026-01-20
+JOB-2174,Data Analyst,Apex Innovations,Nairobi (Hybrid),"SQL, Excel, Tableau",72941,2026-03-05
+JOB-2175,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",167362,2026-06-10
+JOB-2176,AI Engineer,Nairobi Data Solutions,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",207958,2026-05-18
+JOB-2177,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, FastAPI, LangChain",114387,2026-03-06
+JOB-2178,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",126146,2026-05-23
+JOB-2179,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",216573,2026-07-07
+JOB-2180,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Make.com, Airtable, OpenAI API",145441,2026-03-17
+JOB-2181,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Tableau, SQL, Python",70951,2026-04-03
+JOB-2182,BI Analyst,TechCorp Africa,Kisumu,"Tableau, SQL, Python",95523,2026-01-30
+JOB-2183,BI Analyst,CloudPeak Labs,Kisumu,"Power BI, SQL, Excel",84282,2026-05-03
+JOB-2184,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",134060,2026-02-11
+JOB-2185,Data Analyst,Nairobi Data Solutions,Mombasa,"Python, SQL, Power BI, Excel",66565,2026-04-07
+JOB-2186,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",71246,2026-07-13
+JOB-2187,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",187506,2026-07-17
+JOB-2188,AI Engineer,Savannah Systems,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",216809,2026-07-11
+JOB-2189,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, FastAPI, LangChain",89446,2026-06-04
+JOB-2190,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",124028,2026-06-04
+JOB-2191,Data Analyst,Venture Digital,Eldoret,"SQL, Excel, Tableau",92265,2026-01-05
+JOB-2192,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",88710,2026-02-16
+JOB-2193,AI Automation Developer,CloudPeak Labs,Eldoret,"Make.com, Airtable, OpenAI API",100103,2026-01-05
+JOB-2194,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, TypeScript, Node.js, PostgreSQL",95609,2026-06-04
+JOB-2195,BI Analyst,Savannah Systems,Eldoret,"Tableau, SQL, Python",99884,2026-05-28
+JOB-2196,BI Analyst,Venture Digital,Remote,"Tableau, SQL, Python",109165,2026-07-19
+JOB-2197,Junior Python Developer,Venture Digital,Mombasa,"Python, Flask, SQLite",80380,2026-04-14
+JOB-2198,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",176942,2026-04-14
+JOB-2199,AI Automation Developer,Savannah Systems,Eldoret,"Python, Make.com, LLM APIs, Zapier",140279,2026-02-06
+JOB-2200,Junior Python Developer,TechCorp Africa,Eldoret,"Python, Django, MySQL",114409,2026-05-17
+JOB-2201,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",164327,2026-02-10
+JOB-2202,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",142116,2026-05-29
+JOB-2203,Junior Python Developer,Venture Digital,Eldoret,"Python, Flask, SQLite",122182,2026-02-26
+JOB-2204,Data Analyst,Venture Digital,Mombasa,"Python, Pandas, SQL",62708,2026-06-24
+JOB-2205,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"SQL, Excel, Tableau",99224,2026-04-27
+JOB-2206,Junior Python Developer,TechCorp Africa,Mombasa,"Python, Django, MySQL",119688,2026-03-31
+JOB-2207,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",73666,2026-06-11
+JOB-2208,BI Analyst,TechCorp Africa,Mombasa,"Power BI, Advanced Excel",69971,2026-06-28
+JOB-2209,AI Engineer,TechCorp Africa,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",139956,2026-03-29
+JOB-2210,Data Analyst,TechCorp Africa,Kisumu,"Python, Pandas, SQL",64757,2026-06-03
+JOB-2211,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, Make.com, LLM APIs, Zapier",126163,2026-04-15
+JOB-2212,Data Analyst,Apex Innovations,Eldoret,"Python, Pandas, SQL",69916,2026-04-14
+JOB-2213,Data Analyst,TechCorp Africa,Kisumu,"SQL, Excel, Tableau",86838,2026-06-28
+JOB-2214,BI Analyst,Savannah Systems,Kisumu,"Power BI, SQL, Excel",85908,2026-01-30
+JOB-2215,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",103258,2026-06-24
+JOB-2216,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Git, PostgreSQL, FastAPI",96737,2026-06-15
+JOB-2217,BI Analyst,Apex Innovations,Nairobi (Hybrid),"Power BI, SQL, Excel",77342,2026-04-13
+JOB-2218,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, Advanced Excel",75093,2026-06-11
+JOB-2219,AI Automation Developer,TechCorp Africa,Eldoret,"Python, FastAPI, LangChain",135106,2026-07-06
+JOB-2220,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",78300,2026-03-08
+JOB-2221,BI Analyst,TechCorp Africa,Eldoret,"Power BI, Advanced Excel",78575,2026-06-11
+JOB-2222,BI Analyst,Venture Digital,Mombasa,"Power BI, SQL, Excel",86389,2026-02-24
+JOB-2223,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Django, MySQL",123394,2026-04-22
+JOB-2224,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, TypeScript, Node.js, PostgreSQL",106419,2026-03-23
+JOB-2225,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Django, MySQL",107609,2026-05-10
+JOB-2226,BI Analyst,Apex Innovations,Eldoret,"Power BI, SQL, Excel",98572,2026-06-15
+JOB-2227,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",127083,2026-04-09
+JOB-2228,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Python, Make.com, LLM APIs, Zapier",128285,2026-04-30
+JOB-2229,BI Analyst,Venture Digital,Nairobi (Hybrid),"Tableau, SQL, Python",100954,2026-01-14
+JOB-2230,Data Analyst,Nairobi Data Solutions,Kisumu,"Python, SQL, Power BI, Excel",83752,2026-01-22
+JOB-2231,BI Analyst,Venture Digital,Eldoret,"Tableau, SQL, Python",106401,2026-01-29
+JOB-2232,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",131133,2026-05-26
+JOB-2233,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"React, TypeScript, Node.js, PostgreSQL",106653,2026-02-03
+JOB-2234,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"SQL, Excel, Tableau",72875,2026-03-28
+JOB-2235,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",115760,2026-01-31
+JOB-2236,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",166828,2026-02-22
+JOB-2237,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Flask, SQLite",105796,2026-07-09
+JOB-2238,Junior Python Developer,Venture Digital,Remote,"Python, Flask, SQLite",120538,2026-07-12
+JOB-2239,BI Analyst,CloudPeak Labs,Eldoret,"Power BI, Advanced Excel",78081,2026-01-29
+JOB-2240,Full-Stack Web Developer,Savannah Systems,Mombasa,"React, TypeScript, Node.js, PostgreSQL",99762,2026-02-08
+JOB-2241,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",88150,2026-06-01
+JOB-2242,AI Engineer,Venture Digital,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",141792,2026-02-05
+JOB-2243,AI Automation Developer,Savannah Systems,Mombasa,"Make.com, Airtable, OpenAI API",92112,2026-07-09
+JOB-2244,BI Analyst,CloudPeak Labs,Mombasa,"Tableau, SQL, Python",112304,2026-06-03
+JOB-2245,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",105111,2026-01-17
+JOB-2246,Data Analyst,TechCorp Africa,Kisumu,"Python, Pandas, SQL",78023,2026-02-11
+JOB-2247,Data Analyst,Savannah Systems,Mombasa,"SQL, Excel, Tableau",94020,2026-04-18
+JOB-2248,AI Automation Developer,Savannah Systems,Remote,"Make.com, Airtable, OpenAI API",149626,2026-02-18
+JOB-2249,Full-Stack Web Developer,TechCorp Africa,Remote,"React, TypeScript, Node.js, PostgreSQL",103470,2026-02-16
+JOB-2250,AI Automation Developer,Venture Digital,Mombasa,"Make.com, Airtable, OpenAI API",131860,2026-03-22
+JOB-2251,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"PHP, MySQL, WordPress",137552,2026-01-12
+JOB-2252,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Power BI, SQL, Excel",111617,2026-02-16
+JOB-2253,Junior Python Developer,TechCorp Africa,Remote,"Python, Git, PostgreSQL, FastAPI",89541,2026-05-15
+JOB-2254,AI Engineer,CloudPeak Labs,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",200559,2026-03-13
+JOB-2255,Junior Python Developer,Savannah Systems,Kisumu,"Python, Flask, SQLite",106062,2026-04-26
+JOB-2256,BI Analyst,Nairobi Data Solutions,Mombasa,"Tableau, SQL, Python",65614,2026-01-17
+JOB-2257,AI Engineer,Savannah Systems,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",177132,2026-04-08
+JOB-2258,BI Analyst,CloudPeak Labs,Mombasa,"Tableau, SQL, Python",85662,2026-04-18
+JOB-2259,Data Analyst,Apex Innovations,Kisumu,"SQL, Excel, Tableau",67564,2026-06-10
+JOB-2260,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"PHP, MySQL, WordPress",119481,2026-02-24
+JOB-2261,BI Analyst,Nairobi Data Solutions,Remote,"Tableau, SQL, Python",102114,2026-01-13
+JOB-2262,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",114974,2026-02-15
+JOB-2263,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",142187,2026-07-04
+JOB-2264,AI Automation Developer,TechCorp Africa,Remote,"Python, FastAPI, LangChain",130072,2026-04-13
+JOB-2265,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, FastAPI, LangChain",82050,2026-06-22
+JOB-2266,AI Engineer,Venture Digital,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",152913,2026-07-09
+JOB-2267,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",99557,2026-03-14
+JOB-2268,Data Analyst,TechCorp Africa,Eldoret,"Python, Pandas, SQL",103001,2026-02-06
+JOB-2269,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"PHP, MySQL, WordPress",75806,2026-07-03
+JOB-2270,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",168280,2026-07-18
+JOB-2271,AI Automation Developer,Apex Innovations,Mombasa,"Python, Make.com, LLM APIs, Zapier",118197,2026-04-27
+JOB-2272,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",114976,2026-06-18
+JOB-2273,Data Analyst,Nairobi Data Solutions,Mombasa,"SQL, Excel, Tableau",75876,2026-01-05
+JOB-2274,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",182483,2026-05-02
+JOB-2275,Data Analyst,CloudPeak Labs,Mombasa,"SQL, Excel, Tableau",78850,2026-06-27
+JOB-2276,Junior Python Developer,Venture Digital,Nairobi (Hybrid),"Python, Django, MySQL",98831,2026-01-13
+JOB-2277,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"PHP, MySQL, WordPress",92764,2026-04-08
+JOB-2278,BI Analyst,TechCorp Africa,Mombasa,"Power BI, Advanced Excel",97284,2026-05-17
+JOB-2279,BI Analyst,TechCorp Africa,Remote,"Tableau, SQL, Python",94192,2026-02-09
+JOB-2280,Data Analyst,CloudPeak Labs,Mombasa,"Python, Pandas, SQL",75585,2026-05-04
+JOB-2281,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",161873,2026-07-17
+JOB-2282,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, TypeScript, Node.js, PostgreSQL",96452,2026-03-22
+JOB-2283,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Django, MySQL",89129,2026-03-08
+JOB-2284,Junior Python Developer,Savannah Systems,Kisumu,"Python, Git, PostgreSQL, FastAPI",104080,2026-01-06
+JOB-2285,BI Analyst,Apex Innovations,Nairobi (Hybrid),"Power BI, Advanced Excel",83088,2026-01-13
+JOB-2286,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Power BI, SQL, Excel",111249,2026-04-10
+JOB-2287,BI Analyst,Venture Digital,Eldoret,"Power BI, Advanced Excel",113874,2026-02-14
+JOB-2288,Junior Python Developer,TechCorp Africa,Mombasa,"Python, Django, MySQL",117638,2026-06-19
+JOB-2289,Junior Python Developer,Savannah Systems,Kisumu,"Python, Flask, SQLite",112534,2026-06-08
+JOB-2290,Junior Python Developer,Apex Innovations,Remote,"Python, Flask, SQLite",127932,2026-01-12
+JOB-2291,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Git, PostgreSQL, FastAPI",104832,2026-04-14
+JOB-2292,Junior Python Developer,Apex Innovations,Kisumu,"Python, Django, MySQL",71007,2026-03-11
+JOB-2293,BI Analyst,Venture Digital,Remote,"Power BI, SQL, Excel",107207,2026-03-04
+JOB-2294,AI Automation Developer,Apex Innovations,Kisumu,"Python, Make.com, LLM APIs, Zapier",93507,2026-05-28
+JOB-2295,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Make.com, Airtable, OpenAI API",130192,2026-01-12
+JOB-2296,AI Engineer,TechCorp Africa,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",140953,2026-04-30
+JOB-2297,BI Analyst,Nairobi Data Solutions,Remote,"Tableau, SQL, Python",102567,2026-06-24
+JOB-2298,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",96730,2026-06-29
+JOB-2299,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",119064,2026-05-14
+JOB-2300,BI Analyst,Savannah Systems,Remote,"Power BI, Advanced Excel",109569,2026-06-23
+JOB-2301,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Git, PostgreSQL, FastAPI",93650,2026-05-21
+JOB-2302,Data Analyst,CloudPeak Labs,Kisumu,"Python, Pandas, SQL",83411,2026-02-01
+JOB-2303,Junior Python Developer,Venture Digital,Eldoret,"Python, Flask, SQLite",81722,2026-01-27
+JOB-2304,BI Analyst,TechCorp Africa,Eldoret,"Power BI, SQL, Excel",118268,2026-02-16
+JOB-2305,Full-Stack Web Developer,Savannah Systems,Eldoret,"PHP, MySQL, WordPress",109450,2026-07-04
+JOB-2306,Full-Stack Web Developer,Savannah Systems,Mombasa,"React, TypeScript, Node.js, PostgreSQL",87857,2026-05-04
+JOB-2307,AI Engineer,Nairobi Data Solutions,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",146431,2026-01-25
+JOB-2308,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Make.com, Airtable, OpenAI API",101563,2026-06-23
+JOB-2309,Data Analyst,TechCorp Africa,Kisumu,"Python, SQL, Power BI, Excel",68711,2026-03-20
+JOB-2310,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",82343,2026-06-21
+JOB-2311,Full-Stack Web Developer,Apex Innovations,Remote,"React, Tailwind, FastAPI, PostgreSQL",90251,2026-02-15
+JOB-2312,Data Analyst,Venture Digital,Nairobi (Hybrid),"SQL, Excel, Tableau",73547,2026-03-25
+JOB-2313,AI Automation Developer,TechCorp Africa,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",85109,2026-04-27
+JOB-2314,Junior Python Developer,Savannah Systems,Kisumu,"Python, Git, PostgreSQL, FastAPI",106935,2026-01-21
+JOB-2315,Junior Python Developer,Venture Digital,Remote,"Python, Flask, SQLite",111125,2026-02-01
+JOB-2316,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Power BI, SQL, Excel",116195,2026-04-12
+JOB-2317,Data Analyst,Savannah Systems,Mombasa,"Python, SQL, Power BI, Excel",103408,2026-03-17
+JOB-2318,Data Analyst,Venture Digital,Eldoret,"Python, SQL, Power BI, Excel",68905,2026-06-17
+JOB-2319,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Flask, SQLite",76368,2026-02-02
+JOB-2320,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",107219,2026-06-03
+JOB-2321,AI Engineer,Nairobi Data Solutions,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",195897,2026-05-23
+JOB-2322,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Git, PostgreSQL, FastAPI",121047,2026-03-02
+JOB-2323,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Tableau, SQL, Python",117296,2026-04-13
+JOB-2324,Data Analyst,Nairobi Data Solutions,Eldoret,"SQL, Excel, Tableau",63389,2026-03-25
+JOB-2325,AI Engineer,Savannah Systems,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",218511,2026-05-12
+JOB-2326,AI Engineer,Nairobi Data Solutions,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",218818,2026-05-07
+JOB-2327,Data Analyst,Apex Innovations,Remote,"SQL, Excel, Tableau",106026,2026-01-12
+JOB-2328,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",106745,2026-05-27
+JOB-2329,AI Engineer,Apex Innovations,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",148380,2026-04-29
+JOB-2330,Full-Stack Web Developer,Savannah Systems,Eldoret,"PHP, MySQL, WordPress",85181,2026-05-26
+JOB-2331,BI Analyst,Venture Digital,Kisumu,"Power BI, SQL, Excel",90658,2026-05-11
+JOB-2332,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Make.com, Airtable, OpenAI API",125500,2026-04-03
+JOB-2333,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",192541,2026-06-08
+JOB-2334,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Git, PostgreSQL, FastAPI",82803,2026-04-18
+JOB-2335,AI Engineer,Apex Innovations,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",200818,2026-04-06
+JOB-2336,Data Analyst,Apex Innovations,Remote,"Python, SQL, Power BI, Excel",91585,2026-03-07
+JOB-2337,Junior Python Developer,Apex Innovations,Remote,"Python, Django, MySQL",87778,2026-07-05
+JOB-2338,AI Engineer,CloudPeak Labs,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",168364,2026-01-18
+JOB-2339,Full-Stack Web Developer,TechCorp Africa,Mombasa,"PHP, MySQL, WordPress",94975,2026-04-10
+JOB-2340,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",208397,2026-01-02
+JOB-2341,Full-Stack Web Developer,CloudPeak Labs,Kisumu,"React, TypeScript, Node.js, PostgreSQL",110133,2026-03-01
+JOB-2342,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"PHP, MySQL, WordPress",78814,2026-03-11
+JOB-2343,Data Analyst,Savannah Systems,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",62113,2026-06-12
+JOB-2344,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",131214,2026-02-16
+JOB-2345,BI Analyst,Nairobi Data Solutions,Mombasa,"Tableau, SQL, Python",81653,2026-03-21
+JOB-2346,Junior Python Developer,CloudPeak Labs,Remote,"Python, Flask, SQLite",89816,2026-01-01
+JOB-2347,Full-Stack Web Developer,Apex Innovations,Mombasa,"React, TypeScript, Node.js, PostgreSQL",118320,2026-03-05
+JOB-2348,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",155946,2026-06-14
+JOB-2349,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, TypeScript, Node.js, PostgreSQL",111336,2026-04-30
+JOB-2350,AI Automation Developer,Apex Innovations,Eldoret,"Make.com, Airtable, OpenAI API",130108,2026-05-28
+JOB-2351,Junior Python Developer,Venture Digital,Remote,"Python, Git, PostgreSQL, FastAPI",117614,2026-02-06
+JOB-2352,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, Make.com, LLM APIs, Zapier",119030,2026-02-04
+JOB-2353,AI Engineer,CloudPeak Labs,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",149856,2026-06-28
+JOB-2354,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",155057,2026-02-12
+JOB-2355,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",181212,2026-07-04
+JOB-2356,BI Analyst,Nairobi Data Solutions,Eldoret,"Tableau, SQL, Python",77115,2026-05-31
+JOB-2357,AI Engineer,CloudPeak Labs,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",121969,2026-05-04
+JOB-2358,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Django, MySQL",112759,2026-06-06
+JOB-2359,AI Engineer,CloudPeak Labs,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",167414,2026-04-29
+JOB-2360,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",125409,2026-05-25
+JOB-2361,Junior Python Developer,TechCorp Africa,Eldoret,"Python, Django, MySQL",112823,2026-03-30
+JOB-2362,AI Engineer,Apex Innovations,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",151890,2026-01-31
+JOB-2363,AI Engineer,CloudPeak Labs,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",128125,2026-07-13
+JOB-2364,Junior Python Developer,Venture Digital,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",77848,2026-03-30
+JOB-2365,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, TypeScript, Node.js, PostgreSQL",94614,2026-03-09
+JOB-2366,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Flask, SQLite",74114,2026-07-17
+JOB-2367,Junior Python Developer,Nairobi Data Solutions,Kisumu,"Python, Git, PostgreSQL, FastAPI",118406,2026-03-24
+JOB-2368,Full-Stack Web Developer,Savannah Systems,Nairobi (Hybrid),"PHP, MySQL, WordPress",116781,2026-07-18
+JOB-2369,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"SQL, Excel, Tableau",97574,2026-05-23
+JOB-2370,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, TypeScript, Node.js, PostgreSQL",113360,2026-06-10
+JOB-2371,Data Analyst,TechCorp Africa,Mombasa,"SQL, Excel, Tableau",104298,2026-04-09
+JOB-2372,AI Engineer,Venture Digital,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",197576,2026-01-03
+JOB-2373,Full-Stack Web Developer,Nairobi Data Solutions,Remote,"PHP, MySQL, WordPress",101523,2026-04-27
+JOB-2374,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",91353,2026-02-17
+JOB-2375,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",83234,2026-06-25
+JOB-2376,AI Engineer,Venture Digital,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",198714,2026-06-20
+JOB-2377,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",79431,2026-02-16
+JOB-2378,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",111914,2026-01-15
+JOB-2379,AI Automation Developer,CloudPeak Labs,Kisumu,"Python, FastAPI, LangChain",117650,2026-02-03
+JOB-2380,AI Engineer,CloudPeak Labs,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",177716,2026-02-21
+JOB-2381,AI Engineer,Savannah Systems,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",133467,2026-02-04
+JOB-2382,Junior Python Developer,Apex Innovations,Remote,"Python, Flask, SQLite",114976,2026-03-18
+JOB-2383,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, FastAPI, LangChain",124139,2026-03-15
+JOB-2384,Full-Stack Web Developer,TechCorp Africa,Remote,"React, TypeScript, Node.js, PostgreSQL",81441,2026-07-03
+JOB-2385,AI Automation Developer,Apex Innovations,Eldoret,"Python, FastAPI, LangChain",139189,2026-05-09
+JOB-2386,AI Automation Developer,CloudPeak Labs,Remote,"Make.com, Airtable, OpenAI API",145429,2026-04-28
+JOB-2387,Full-Stack Web Developer,Venture Digital,Eldoret,"React, TypeScript, Node.js, PostgreSQL",127249,2026-01-09
+JOB-2388,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",101401,2026-03-13
+JOB-2389,Data Analyst,Nairobi Data Solutions,Mombasa,"Python, SQL, Power BI, Excel",105105,2026-06-01
+JOB-2390,BI Analyst,Apex Innovations,Eldoret,"Power BI, Advanced Excel",101041,2026-03-30
+JOB-2391,Junior Python Developer,Savannah Systems,Eldoret,"Python, Flask, SQLite",73040,2026-07-02
+JOB-2392,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Django, MySQL",122331,2026-06-10
+JOB-2393,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",102042,2026-07-18
+JOB-2394,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",115252,2026-07-04
+JOB-2395,AI Engineer,TechCorp Africa,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",124358,2026-03-26
+JOB-2396,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",93164,2026-06-16
+JOB-2397,Data Analyst,TechCorp Africa,Mombasa,"Python, Pandas, SQL",104311,2026-07-07
+JOB-2398,AI Engineer,Savannah Systems,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",153893,2026-02-11
+JOB-2399,Full-Stack Web Developer,Venture Digital,Eldoret,"React, TypeScript, Node.js, PostgreSQL",120408,2026-06-13
+JOB-2400,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Power BI, Advanced Excel",102957,2026-06-18
+JOB-2401,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, FastAPI, LangChain",90756,2026-06-21
+JOB-2402,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",105747,2026-05-05
+JOB-2403,Junior Python Developer,Savannah Systems,Remote,"Python, Django, MySQL",124443,2026-01-02
+JOB-2404,AI Engineer,TechCorp Africa,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",129686,2026-01-30
+JOB-2405,AI Automation Developer,Venture Digital,Eldoret,"Python, FastAPI, LangChain",140963,2026-07-16
+JOB-2406,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",75207,2026-04-16
+JOB-2407,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",188619,2026-05-25
+JOB-2408,AI Automation Developer,Apex Innovations,Mombasa,"Python, FastAPI, LangChain",135922,2026-04-14
+JOB-2409,AI Engineer,CloudPeak Labs,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",182711,2026-04-18
+JOB-2410,Data Analyst,TechCorp Africa,Kisumu,"SQL, Excel, Tableau",86342,2026-02-01
+JOB-2411,Data Analyst,CloudPeak Labs,Eldoret,"SQL, Excel, Tableau",69715,2026-05-22
+JOB-2412,AI Automation Developer,TechCorp Africa,Remote,"Python, Make.com, LLM APIs, Zapier",115585,2026-07-12
+JOB-2413,BI Analyst,Savannah Systems,Eldoret,"Tableau, SQL, Python",83073,2026-07-15
+JOB-2414,Junior Python Developer,Venture Digital,Mombasa,"Python, Flask, SQLite",80382,2026-03-27
+JOB-2415,AI Automation Developer,CloudPeak Labs,Eldoret,"Python, FastAPI, LangChain",92329,2026-06-15
+JOB-2416,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Flask, SQLite",115033,2026-06-07
+JOB-2417,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",151750,2026-06-29
+JOB-2418,AI Engineer,TechCorp Africa,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",126721,2026-04-01
+JOB-2419,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",108675,2026-01-10
+JOB-2420,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",89984,2026-06-13
+JOB-2421,AI Engineer,TechCorp Africa,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",131138,2026-06-18
+JOB-2422,AI Engineer,TechCorp Africa,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",137347,2026-01-25
+JOB-2423,AI Automation Developer,CloudPeak Labs,Eldoret,"Python, Make.com, LLM APIs, Zapier",113613,2026-01-20
+JOB-2424,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Django, MySQL",82677,2026-06-09
+JOB-2425,Full-Stack Web Developer,Savannah Systems,Remote,"React, Tailwind, FastAPI, PostgreSQL",81610,2026-01-31
+JOB-2426,BI Analyst,CloudPeak Labs,Mombasa,"Tableau, SQL, Python",96497,2026-03-30
+JOB-2427,Junior Python Developer,Venture Digital,Mombasa,"Python, Flask, SQLite",116332,2026-06-08
+JOB-2428,Data Analyst,Savannah Systems,Nairobi (Hybrid),"Python, Pandas, SQL",65448,2026-06-05
+JOB-2429,AI Engineer,Venture Digital,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",217359,2026-05-24
+JOB-2430,AI Automation Developer,TechCorp Africa,Eldoret,"Make.com, Airtable, OpenAI API",134823,2026-01-17
+JOB-2431,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, TypeScript, Node.js, PostgreSQL",116779,2026-06-13
+JOB-2432,AI Automation Developer,Venture Digital,Remote,"Make.com, Airtable, OpenAI API",122468,2026-04-26
+JOB-2433,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",216410,2026-04-02
+JOB-2434,AI Engineer,Venture Digital,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",196373,2026-05-13
+JOB-2435,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",193294,2026-05-29
+JOB-2436,Junior Python Developer,Nairobi Data Solutions,Kisumu,"Python, Git, PostgreSQL, FastAPI",92740,2026-06-30
+JOB-2437,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Git, PostgreSQL, FastAPI",114002,2026-07-07
+JOB-2438,BI Analyst,CloudPeak Labs,Eldoret,"Power BI, Advanced Excel",94300,2026-01-26
+JOB-2439,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",157487,2026-03-23
+JOB-2440,BI Analyst,TechCorp Africa,Kisumu,"Power BI, SQL, Excel",84877,2026-02-11
+JOB-2441,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"React, TypeScript, Node.js, PostgreSQL",128352,2026-07-11
+JOB-2442,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",109723,2026-02-17
+JOB-2443,Full-Stack Web Developer,TechCorp Africa,Remote,"PHP, MySQL, WordPress",95281,2026-07-07
+JOB-2444,Full-Stack Web Developer,Apex Innovations,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",102425,2026-01-08
+JOB-2445,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",73080,2026-07-07
+JOB-2446,Full-Stack Web Developer,Savannah Systems,Kisumu,"React, TypeScript, Node.js, PostgreSQL",97614,2026-04-11
+JOB-2447,Full-Stack Web Developer,TechCorp Africa,Mombasa,"React, TypeScript, Node.js, PostgreSQL",82788,2026-06-28
+JOB-2448,BI Analyst,TechCorp Africa,Kisumu,"Power BI, SQL, Excel",93903,2026-02-27
+JOB-2449,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",184027,2026-02-20
+JOB-2450,BI Analyst,Nairobi Data Solutions,Kisumu,"Power BI, SQL, Excel",104261,2026-04-06
+JOB-2451,Junior Python Developer,Venture Digital,Eldoret,"Python, Git, PostgreSQL, FastAPI",87630,2026-05-16
+JOB-2452,Data Analyst,TechCorp Africa,Remote,"Python, Pandas, SQL",85538,2026-02-18
+JOB-2453,AI Automation Developer,Venture Digital,Eldoret,"Python, FastAPI, LangChain",122600,2026-06-18
+JOB-2454,Data Analyst,Nairobi Data Solutions,Remote,"SQL, Excel, Tableau",94964,2026-06-13
+JOB-2455,AI Automation Developer,Savannah Systems,Remote,"Python, FastAPI, LangChain",119071,2026-04-05
+JOB-2456,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, FastAPI, LangChain",125838,2026-01-17
+JOB-2457,Junior Python Developer,TechCorp Africa,Nairobi (Hybrid),"Python, Django, MySQL",124093,2026-05-04
+JOB-2458,Junior Python Developer,TechCorp Africa,Remote,"Python, Flask, SQLite",82275,2026-06-07
+JOB-2459,AI Automation Developer,CloudPeak Labs,Eldoret,"Make.com, Airtable, OpenAI API",141332,2026-05-02
+JOB-2460,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",163950,2026-01-18
+JOB-2461,Full-Stack Web Developer,CloudPeak Labs,Kisumu,"PHP, MySQL, WordPress",89215,2026-02-15
+JOB-2462,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",177941,2026-05-30
+JOB-2463,BI Analyst,TechCorp Africa,Eldoret,"Power BI, SQL, Excel",113908,2026-01-02
+JOB-2464,Full-Stack Web Developer,CloudPeak Labs,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",123689,2026-04-05
+JOB-2465,BI Analyst,Apex Innovations,Kisumu,"Tableau, SQL, Python",68754,2026-06-14
+JOB-2466,Full-Stack Web Developer,TechCorp Africa,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",93037,2026-01-19
+JOB-2467,Full-Stack Web Developer,Venture Digital,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",84496,2026-05-08
+JOB-2468,Full-Stack Web Developer,Nairobi Data Solutions,Remote,"React, TypeScript, Node.js, PostgreSQL",130147,2026-01-05
+JOB-2469,BI Analyst,TechCorp Africa,Eldoret,"Power BI, Advanced Excel",86727,2026-03-05
+JOB-2470,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Git, PostgreSQL, FastAPI",73081,2026-05-29
+JOB-2471,AI Engineer,Savannah Systems,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",151656,2026-04-22
+JOB-2472,Full-Stack Web Developer,TechCorp Africa,Eldoret,"PHP, MySQL, WordPress",118241,2026-03-31
+JOB-2473,Junior Python Developer,Venture Digital,Eldoret,"Python, Git, PostgreSQL, FastAPI",120189,2026-05-01
+JOB-2474,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Django, MySQL",106751,2026-03-11
+JOB-2475,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",74596,2026-05-12
+JOB-2476,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, FastAPI, LangChain",147364,2026-02-23
+JOB-2477,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"React, TypeScript, Node.js, PostgreSQL",112804,2026-01-20
+JOB-2478,Data Analyst,Apex Innovations,Kisumu,"SQL, Excel, Tableau",63586,2026-03-21
+JOB-2479,Junior Python Developer,Apex Innovations,Eldoret,"Python, Flask, SQLite",113543,2026-06-11
+JOB-2480,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",180603,2026-03-01
+JOB-2481,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",114815,2026-04-19
+JOB-2482,AI Automation Developer,Venture Digital,Remote,"Python, FastAPI, LangChain",93428,2026-06-08
+JOB-2483,AI Automation Developer,Savannah Systems,Kisumu,"Python, FastAPI, LangChain",108854,2026-04-23
+JOB-2484,Data Analyst,Nairobi Data Solutions,Eldoret,"Python, SQL, Power BI, Excel",79194,2026-02-16
+JOB-2485,BI Analyst,TechCorp Africa,Eldoret,"Tableau, SQL, Python",75028,2026-06-10
+JOB-2486,Data Analyst,Venture Digital,Eldoret,"Python, Pandas, SQL",78394,2026-05-23
+JOB-2487,AI Engineer,Venture Digital,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",134472,2026-03-31
+JOB-2488,Full-Stack Web Developer,TechCorp Africa,Eldoret,"React, TypeScript, Node.js, PostgreSQL",83329,2026-02-19
+JOB-2489,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, SQL, Excel",107845,2026-04-28
+JOB-2490,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",93284,2026-02-20
+JOB-2491,Full-Stack Web Developer,Savannah Systems,Remote,"React, Tailwind, FastAPI, PostgreSQL",139813,2026-06-03
+JOB-2492,BI Analyst,CloudPeak Labs,Kisumu,"Power BI, SQL, Excel",107963,2026-02-18
+JOB-2493,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"PHP, MySQL, WordPress",101201,2026-01-04
+JOB-2494,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",122839,2026-02-26
+JOB-2495,AI Automation Developer,Venture Digital,Nairobi (Hybrid),"Python, FastAPI, LangChain",97069,2026-03-01
+JOB-2496,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",147155,2026-06-01
+JOB-2497,Data Analyst,Apex Innovations,Kisumu,"SQL, Excel, Tableau",61431,2026-04-18
+JOB-2498,Junior Python Developer,Venture Digital,Eldoret,"Python, Django, MySQL",70162,2026-07-02
+JOB-2499,AI Automation Developer,Venture Digital,Remote,"Python, FastAPI, LangChain",89833,2026-03-11
+JOB-2500,AI Automation Developer,TechCorp Africa,Kisumu,"Make.com, Airtable, OpenAI API",82643,2026-03-23
+JOB-2501,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",117299,2026-06-27
+JOB-2502,Data Analyst,Savannah Systems,Remote,"Python, Pandas, SQL",61171,2026-05-23
+JOB-2503,Full-Stack Web Developer,Nairobi Data Solutions,Remote,"PHP, MySQL, WordPress",80432,2026-06-14
+JOB-2504,Junior Python Developer,CloudPeak Labs,Remote,"Python, Git, PostgreSQL, FastAPI",122822,2026-06-14
+JOB-2505,Data Analyst,Savannah Systems,Mombasa,"Python, SQL, Power BI, Excel",89055,2026-05-20
+JOB-2506,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",67345,2026-04-27
+JOB-2507,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",113365,2026-02-02
+JOB-2508,Data Analyst,CloudPeak Labs,Kisumu,"SQL, Excel, Tableau",66171,2026-07-05
+JOB-2509,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Power BI, SQL, Excel",66633,2026-07-17
+JOB-2510,AI Engineer,Venture Digital,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",167945,2026-03-26
+JOB-2511,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"PHP, MySQL, WordPress",131137,2026-04-08
+JOB-2512,BI Analyst,CloudPeak Labs,Eldoret,"Power BI, Advanced Excel",89487,2026-02-07
+JOB-2513,AI Automation Developer,Savannah Systems,Remote,"Make.com, Airtable, OpenAI API",147263,2026-03-04
+JOB-2514,Data Analyst,CloudPeak Labs,Eldoret,"SQL, Excel, Tableau",69283,2026-04-20
+JOB-2515,AI Automation Developer,Venture Digital,Kisumu,"Make.com, Airtable, OpenAI API",98133,2026-04-26
+JOB-2516,AI Automation Developer,Venture Digital,Mombasa,"Python, Make.com, LLM APIs, Zapier",107624,2026-06-17
+JOB-2517,Junior Python Developer,Apex Innovations,Remote,"Python, Git, PostgreSQL, FastAPI",99118,2026-03-07
+JOB-2518,Data Analyst,Venture Digital,Mombasa,"Python, SQL, Power BI, Excel",101971,2026-01-06
+JOB-2519,AI Automation Developer,TechCorp Africa,Mombasa,"Python, FastAPI, LangChain",112658,2026-07-16
+JOB-2520,BI Analyst,Savannah Systems,Eldoret,"Tableau, SQL, Python",114159,2026-06-01
+JOB-2521,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",87239,2026-02-24
+JOB-2522,Data Analyst,Venture Digital,Remote,"SQL, Excel, Tableau",66971,2026-07-17
+JOB-2523,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, Make.com, LLM APIs, Zapier",145794,2026-01-27
+JOB-2524,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",124262,2026-01-08
+JOB-2525,Full-Stack Web Developer,Apex Innovations,Mombasa,"React, TypeScript, Node.js, PostgreSQL",77307,2026-07-17
+JOB-2526,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",182987,2026-05-19
+JOB-2527,AI Engineer,TechCorp Africa,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",172756,2026-06-07
+JOB-2528,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"PHP, MySQL, WordPress",76529,2026-02-28
+JOB-2529,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Power BI, Advanced Excel",108360,2026-07-15
+JOB-2530,Data Analyst,Apex Innovations,Remote,"SQL, Excel, Tableau",83172,2026-07-08
+JOB-2531,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, FastAPI, LangChain",80645,2026-03-01
+JOB-2532,AI Automation Developer,TechCorp Africa,Mombasa,"Python, FastAPI, LangChain",132142,2026-04-18
+JOB-2533,AI Automation Developer,TechCorp Africa,Kisumu,"Python, FastAPI, LangChain",126037,2026-05-11
+JOB-2534,AI Automation Developer,Apex Innovations,Remote,"Python, Make.com, LLM APIs, Zapier",105556,2026-06-12
+JOB-2535,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",93230,2026-03-23
+JOB-2536,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Django, MySQL",81439,2026-05-08
+JOB-2537,AI Engineer,TechCorp Africa,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",138058,2026-04-04
+JOB-2538,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, SQL, Excel",87433,2026-03-07
+JOB-2539,BI Analyst,Apex Innovations,Nairobi (Hybrid),"Power BI, SQL, Excel",86447,2026-03-28
+JOB-2540,BI Analyst,Apex Innovations,Remote,"Power BI, SQL, Excel",112246,2026-07-10
+JOB-2541,Full-Stack Web Developer,Savannah Systems,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",125100,2026-02-15
+JOB-2542,AI Automation Developer,Venture Digital,Eldoret,"Python, Make.com, LLM APIs, Zapier",133798,2026-05-17
+JOB-2543,BI Analyst,Apex Innovations,Kisumu,"Power BI, Advanced Excel",75449,2026-04-25
+JOB-2544,Data Analyst,Venture Digital,Mombasa,"Python, Pandas, SQL",62454,2026-07-06
+JOB-2545,BI Analyst,Nairobi Data Solutions,Eldoret,"Power BI, SQL, Excel",74031,2026-07-09
+JOB-2546,BI Analyst,Savannah Systems,Mombasa,"Power BI, SQL, Excel",73472,2026-06-17
+JOB-2547,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",135282,2026-05-11
+JOB-2548,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",118454,2026-03-04
+JOB-2549,Data Analyst,Savannah Systems,Eldoret,"Python, Pandas, SQL",89304,2026-01-19
+JOB-2550,AI Automation Developer,Venture Digital,Kisumu,"Python, Make.com, LLM APIs, Zapier",131875,2026-06-17
+JOB-2551,Data Analyst,Venture Digital,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",71639,2026-02-21
+JOB-2552,Data Analyst,Venture Digital,Mombasa,"Python, SQL, Power BI, Excel",71240,2026-07-06
+JOB-2553,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",152762,2026-03-09
+JOB-2554,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",134869,2026-06-18
+JOB-2555,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"PHP, MySQL, WordPress",134659,2026-02-04
+JOB-2556,BI Analyst,Venture Digital,Remote,"Power BI, SQL, Excel",95462,2026-05-29
+JOB-2557,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",82851,2026-06-10
+JOB-2558,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",105600,2026-03-09
+JOB-2559,BI Analyst,TechCorp Africa,Remote,"Power BI, SQL, Excel",111087,2026-02-14
+JOB-2560,AI Automation Developer,Venture Digital,Eldoret,"Python, FastAPI, LangChain",144046,2026-01-15
+JOB-2561,Data Analyst,Savannah Systems,Remote,"Python, SQL, Power BI, Excel",76789,2026-01-21
+JOB-2562,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",117892,2026-06-28
+JOB-2563,AI Automation Developer,Apex Innovations,Eldoret,"Python, FastAPI, LangChain",110795,2026-06-22
+JOB-2564,BI Analyst,Venture Digital,Eldoret,"Tableau, SQL, Python",99775,2026-06-11
+JOB-2565,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Power BI, Advanced Excel",85389,2026-01-06
+JOB-2566,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",126716,2026-01-12
+JOB-2567,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",205371,2026-04-16
+JOB-2568,Data Analyst,TechCorp Africa,Kisumu,"Python, SQL, Power BI, Excel",62800,2026-04-09
+JOB-2569,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",216055,2026-06-26
+JOB-2570,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"PHP, MySQL, WordPress",129128,2026-07-09
+JOB-2571,BI Analyst,Apex Innovations,Eldoret,"Power BI, SQL, Excel",102465,2026-02-08
+JOB-2572,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"PHP, MySQL, WordPress",106337,2026-04-17
+JOB-2573,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",125463,2026-02-06
+JOB-2574,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",95634,2026-02-28
+JOB-2575,Data Analyst,CloudPeak Labs,Mombasa,"SQL, Excel, Tableau",76018,2026-05-19
+JOB-2576,Full-Stack Web Developer,Venture Digital,Kisumu,"React, TypeScript, Node.js, PostgreSQL",119199,2026-04-18
+JOB-2577,BI Analyst,Apex Innovations,Kisumu,"Power BI, SQL, Excel",107092,2026-01-12
+JOB-2578,Full-Stack Web Developer,TechCorp Africa,Kisumu,"PHP, MySQL, WordPress",130398,2026-07-16
+JOB-2579,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",60726,2026-06-26
+JOB-2580,AI Automation Developer,Nairobi Data Solutions,Remote,"Python, FastAPI, LangChain",118211,2026-06-10
+JOB-2581,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Make.com, Airtable, OpenAI API",114542,2026-06-05
+JOB-2582,AI Automation Developer,TechCorp Africa,Nairobi (Hybrid),"Python, FastAPI, LangChain",104306,2026-05-23
+JOB-2583,Data Analyst,Nairobi Data Solutions,Kisumu,"Python, SQL, Power BI, Excel",109353,2026-07-13
+JOB-2584,BI Analyst,Savannah Systems,Kisumu,"Tableau, SQL, Python",74101,2026-02-20
+JOB-2585,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",166619,2026-01-03
+JOB-2586,AI Automation Developer,Venture Digital,Mombasa,"Python, Make.com, LLM APIs, Zapier",110373,2026-05-11
+JOB-2587,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",148669,2026-01-12
+JOB-2588,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, Advanced Excel",89364,2026-04-11
+JOB-2589,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",128470,2026-06-02
+JOB-2590,Data Analyst,Venture Digital,Eldoret,"Python, SQL, Power BI, Excel",73749,2026-04-17
+JOB-2591,Junior Python Developer,Apex Innovations,Mombasa,"Python, Git, PostgreSQL, FastAPI",94950,2026-03-14
+JOB-2592,Full-Stack Web Developer,Venture Digital,Remote,"PHP, MySQL, WordPress",111027,2026-04-18
+JOB-2593,Junior Python Developer,Savannah Systems,Mombasa,"Python, Django, MySQL",124312,2026-03-04
+JOB-2594,BI Analyst,Nairobi Data Solutions,Mombasa,"Power BI, SQL, Excel",66141,2026-04-10
+JOB-2595,AI Automation Developer,TechCorp Africa,Remote,"Python, Make.com, LLM APIs, Zapier",148803,2026-06-14
+JOB-2596,Data Analyst,TechCorp Africa,Eldoret,"Python, Pandas, SQL",108796,2026-07-07
+JOB-2597,Junior Python Developer,Apex Innovations,Mombasa,"Python, Django, MySQL",114014,2026-05-06
+JOB-2598,BI Analyst,TechCorp Africa,Nairobi (Hybrid),"Tableau, SQL, Python",73767,2026-03-10
+JOB-2599,Junior Python Developer,Apex Innovations,Eldoret,"Python, Flask, SQLite",99504,2026-01-31
+JOB-2600,AI Automation Developer,TechCorp Africa,Kisumu,"Python, FastAPI, LangChain",87069,2026-04-30
+JOB-2601,BI Analyst,Savannah Systems,Mombasa,"Power BI, SQL, Excel",89323,2026-06-03
+JOB-2602,BI Analyst,Venture Digital,Mombasa,"Power BI, Advanced Excel",90833,2026-02-20
+JOB-2603,Junior Python Developer,Venture Digital,Mombasa,"Python, Git, PostgreSQL, FastAPI",120062,2026-01-30
+JOB-2604,Junior Python Developer,CloudPeak Labs,Remote,"Python, Git, PostgreSQL, FastAPI",92052,2026-06-19
+JOB-2605,AI Automation Developer,CloudPeak Labs,Mombasa,"Make.com, Airtable, OpenAI API",103173,2026-07-15
+JOB-2606,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",95372,2026-03-18
+JOB-2607,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",101575,2026-01-22
+JOB-2608,AI Automation Developer,CloudPeak Labs,Kisumu,"Python, Make.com, LLM APIs, Zapier",82352,2026-05-21
+JOB-2609,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Django, MySQL",80582,2026-06-28
+JOB-2610,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, SQL, Excel",69857,2026-03-26
+JOB-2611,AI Engineer,Apex Innovations,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",120138,2026-04-13
+JOB-2612,AI Automation Developer,Savannah Systems,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",105879,2026-05-05
+JOB-2613,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",78283,2026-06-28
+JOB-2614,Full-Stack Web Developer,TechCorp Africa,Mombasa,"PHP, MySQL, WordPress",109919,2026-06-01
+JOB-2615,Junior Python Developer,Savannah Systems,Kisumu,"Python, Django, MySQL",118980,2026-01-08
+JOB-2616,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",118975,2026-04-01
+JOB-2617,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"PHP, MySQL, WordPress",76708,2026-02-16
+JOB-2618,AI Automation Developer,Venture Digital,Kisumu,"Python, FastAPI, LangChain",135690,2026-01-05
+JOB-2619,Data Analyst,Apex Innovations,Nairobi (Hybrid),"SQL, Excel, Tableau",89689,2026-01-12
+JOB-2620,AI Engineer,TechCorp Africa,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",180011,2026-02-21
+JOB-2621,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",178954,2026-06-10
+JOB-2622,AI Engineer,Savannah Systems,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",188344,2026-06-28
+JOB-2623,Full-Stack Web Developer,Venture Digital,Mombasa,"PHP, MySQL, WordPress",96083,2026-06-28
+JOB-2624,AI Automation Developer,CloudPeak Labs,Mombasa,"Make.com, Airtable, OpenAI API",128456,2026-03-13
+JOB-2625,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",142320,2026-04-06
+JOB-2626,BI Analyst,Venture Digital,Mombasa,"Power BI, Advanced Excel",111092,2026-06-24
+JOB-2627,AI Engineer,CloudPeak Labs,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",156188,2026-06-20
+JOB-2628,BI Analyst,Venture Digital,Remote,"Tableau, SQL, Python",91943,2026-05-06
+JOB-2629,Full-Stack Web Developer,Apex Innovations,Remote,"React, TypeScript, Node.js, PostgreSQL",127887,2026-02-04
+JOB-2630,AI Engineer,TechCorp Africa,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",130503,2026-01-26
+JOB-2631,Data Analyst,Venture Digital,Mombasa,"Python, SQL, Power BI, Excel",63363,2026-01-25
+JOB-2632,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, TypeScript, Node.js, PostgreSQL",117727,2026-05-16
+JOB-2633,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",116216,2026-06-13
+JOB-2634,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",119189,2026-05-08
+JOB-2635,AI Automation Developer,Venture Digital,Mombasa,"Make.com, Airtable, OpenAI API",104322,2026-05-22
+JOB-2636,AI Automation Developer,CloudPeak Labs,Kisumu,"Python, FastAPI, LangChain",147628,2026-03-02
+JOB-2637,BI Analyst,Savannah Systems,Remote,"Power BI, SQL, Excel",77449,2026-05-04
+JOB-2638,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",166092,2026-07-03
+JOB-2639,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Make.com, Airtable, OpenAI API",133117,2026-02-24
+JOB-2640,BI Analyst,Venture Digital,Kisumu,"Power BI, Advanced Excel",115740,2026-02-08
+JOB-2641,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"SQL, Excel, Tableau",93204,2026-01-13
+JOB-2642,Full-Stack Web Developer,Savannah Systems,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",98864,2026-01-25
+JOB-2643,AI Engineer,TechCorp Africa,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",209571,2026-07-19
+JOB-2644,AI Engineer,Apex Innovations,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",132145,2026-01-14
+JOB-2645,Junior Python Developer,Apex Innovations,Eldoret,"Python, Git, PostgreSQL, FastAPI",84743,2026-03-20
+JOB-2646,AI Engineer,Venture Digital,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",176378,2026-01-08
+JOB-2647,Junior Python Developer,Apex Innovations,Remote,"Python, Flask, SQLite",77927,2026-04-08
+JOB-2648,BI Analyst,TechCorp Africa,Eldoret,"Power BI, SQL, Excel",89142,2026-07-04
+JOB-2649,Data Analyst,Nairobi Data Solutions,Kisumu,"SQL, Excel, Tableau",63167,2026-02-07
+JOB-2650,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"SQL, Excel, Tableau",75275,2026-05-01
+JOB-2651,Full-Stack Web Developer,Apex Innovations,Mombasa,"React, TypeScript, Node.js, PostgreSQL",94008,2026-04-17
+JOB-2652,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",102291,2026-07-15
+JOB-2653,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, Make.com, LLM APIs, Zapier",82224,2026-07-17
+JOB-2654,AI Automation Developer,Savannah Systems,Kisumu,"Python, Make.com, LLM APIs, Zapier",112441,2026-06-06
+JOB-2655,Data Analyst,Apex Innovations,Mombasa,"Python, SQL, Power BI, Excel",83478,2026-05-18
+JOB-2656,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"React, TypeScript, Node.js, PostgreSQL",104796,2026-06-10
+JOB-2657,AI Automation Developer,Savannah Systems,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",134040,2026-04-04
+JOB-2658,Data Analyst,CloudPeak Labs,Eldoret,"Python, Pandas, SQL",65842,2026-05-20
+JOB-2659,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",97005,2026-02-17
+JOB-2660,AI Automation Developer,TechCorp Africa,Mombasa,"Make.com, Airtable, OpenAI API",147055,2026-05-26
+JOB-2661,AI Engineer,Savannah Systems,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",194619,2026-07-18
+JOB-2662,Data Analyst,CloudPeak Labs,Remote,"Python, SQL, Power BI, Excel",84972,2026-04-10
+JOB-2663,Junior Python Developer,TechCorp Africa,Nairobi (Hybrid),"Python, Flask, SQLite",100154,2026-02-23
+JOB-2664,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",203692,2026-06-11
+JOB-2665,Data Analyst,Apex Innovations,Remote,"Python, Pandas, SQL",109131,2026-06-21
+JOB-2666,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",119283,2026-01-13
+JOB-2667,Data Analyst,TechCorp Africa,Remote,"Python, SQL, Power BI, Excel",62100,2026-03-15
+JOB-2668,AI Engineer,CloudPeak Labs,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",138199,2026-01-02
+JOB-2669,AI Engineer,TechCorp Africa,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",151881,2026-06-12
+JOB-2670,Data Analyst,Savannah Systems,Nairobi (Hybrid),"SQL, Excel, Tableau",84087,2026-01-29
+JOB-2671,BI Analyst,TechCorp Africa,Eldoret,"Tableau, SQL, Python",84643,2026-03-31
+JOB-2672,AI Engineer,TechCorp Africa,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",139611,2026-01-16
+JOB-2673,Data Analyst,Apex Innovations,Remote,"Python, Pandas, SQL",92245,2026-06-30
+JOB-2674,Junior Python Developer,Savannah Systems,Nairobi (Hybrid),"Python, Flask, SQLite",100116,2026-05-14
+JOB-2675,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",79025,2026-01-07
+JOB-2676,AI Automation Developer,TechCorp Africa,Eldoret,"Make.com, Airtable, OpenAI API",135668,2026-05-15
+JOB-2677,AI Automation Developer,Savannah Systems,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",107606,2026-07-19
+JOB-2678,Full-Stack Web Developer,Venture Digital,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",103572,2026-06-06
+JOB-2679,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Git, PostgreSQL, FastAPI",103870,2026-05-04
+JOB-2680,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Python, FastAPI, LangChain",101607,2026-05-17
+JOB-2681,Full-Stack Web Developer,Apex Innovations,Remote,"React, Tailwind, FastAPI, PostgreSQL",139654,2026-02-01
+JOB-2682,AI Automation Developer,Venture Digital,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",118458,2026-03-31
+JOB-2683,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, FastAPI, LangChain",126473,2026-02-14
+JOB-2684,BI Analyst,Savannah Systems,Kisumu,"Power BI, SQL, Excel",78379,2026-04-05
+JOB-2685,AI Automation Developer,Savannah Systems,Mombasa,"Python, Make.com, LLM APIs, Zapier",113840,2026-06-24
+JOB-2686,AI Automation Developer,Venture Digital,Eldoret,"Python, Make.com, LLM APIs, Zapier",98990,2026-06-08
+JOB-2687,Data Analyst,Venture Digital,Remote,"SQL, Excel, Tableau",102736,2026-04-24
+JOB-2688,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, TypeScript, Node.js, PostgreSQL",122562,2026-02-23
+JOB-2689,Data Analyst,Nairobi Data Solutions,Mombasa,"SQL, Excel, Tableau",107118,2026-03-02
+JOB-2690,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Flask, SQLite",114605,2026-03-27
+JOB-2691,AI Engineer,Nairobi Data Solutions,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",187468,2026-01-03
+JOB-2692,AI Engineer,Venture Digital,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",197227,2026-04-18
+JOB-2693,Data Analyst,TechCorp Africa,Mombasa,"Python, SQL, Power BI, Excel",107153,2026-01-11
+JOB-2694,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",105851,2026-02-17
+JOB-2695,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Power BI, Advanced Excel",106316,2026-03-30
+JOB-2696,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",128627,2026-04-18
+JOB-2697,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, SQL, Excel",93001,2026-01-17
+JOB-2698,BI Analyst,Savannah Systems,Kisumu,"Tableau, SQL, Python",115081,2026-01-08
+JOB-2699,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",138069,2026-03-06
+JOB-2700,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",87357,2026-04-03
+JOB-2701,AI Engineer,Apex Innovations,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",142601,2026-02-05
+JOB-2702,Full-Stack Web Developer,Apex Innovations,Eldoret,"PHP, MySQL, WordPress",94710,2026-06-20
+JOB-2703,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"PHP, MySQL, WordPress",95022,2026-07-19
+JOB-2704,BI Analyst,Venture Digital,Kisumu,"Power BI, Advanced Excel",108896,2026-04-03
+JOB-2705,BI Analyst,Apex Innovations,Kisumu,"Power BI, SQL, Excel",77297,2026-01-09
+JOB-2706,AI Engineer,Savannah Systems,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",187712,2026-06-09
+JOB-2707,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"Python, Pandas, SQL",69171,2026-05-28
+JOB-2708,Full-Stack Web Developer,Venture Digital,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",78696,2026-04-13
+JOB-2709,BI Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"Tableau, SQL, Python",110740,2026-04-26
+JOB-2710,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",76105,2026-03-09
+JOB-2711,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"SQL, Excel, Tableau",84729,2026-04-19
+JOB-2712,AI Automation Developer,Apex Innovations,Remote,"Make.com, Airtable, OpenAI API",89256,2026-04-15
+JOB-2713,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",139789,2026-04-08
+JOB-2714,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, TypeScript, Node.js, PostgreSQL",131575,2026-05-19
+JOB-2715,BI Analyst,CloudPeak Labs,Mombasa,"Tableau, SQL, Python",108410,2026-04-19
+JOB-2716,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, Make.com, LLM APIs, Zapier",82179,2026-01-23
+JOB-2717,Junior Python Developer,Apex Innovations,Remote,"Python, Git, PostgreSQL, FastAPI",90700,2026-05-16
+JOB-2718,Data Analyst,Savannah Systems,Eldoret,"SQL, Excel, Tableau",88152,2026-03-09
+JOB-2719,Junior Python Developer,Savannah Systems,Kisumu,"Python, Git, PostgreSQL, FastAPI",85042,2026-04-21
+JOB-2720,BI Analyst,CloudPeak Labs,Eldoret,"Tableau, SQL, Python",112068,2026-01-24
+JOB-2721,Junior Python Developer,Apex Innovations,Mombasa,"Python, Flask, SQLite",127272,2026-06-26
+JOB-2722,Full-Stack Web Developer,Apex Innovations,Kisumu,"React, TypeScript, Node.js, PostgreSQL",112726,2026-06-30
+JOB-2723,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",123832,2026-07-07
+JOB-2724,AI Engineer,Venture Digital,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",208454,2026-04-13
+JOB-2725,AI Engineer,CloudPeak Labs,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",158402,2026-05-08
+JOB-2726,BI Analyst,Venture Digital,Eldoret,"Tableau, SQL, Python",85466,2026-06-13
+JOB-2727,Data Analyst,CloudPeak Labs,Kisumu,"Python, Pandas, SQL",95517,2026-04-11
+JOB-2728,Data Analyst,Savannah Systems,Mombasa,"SQL, Excel, Tableau",83736,2026-05-06
+JOB-2729,BI Analyst,Venture Digital,Eldoret,"Power BI, Advanced Excel",92127,2026-01-22
+JOB-2730,Full-Stack Web Developer,Venture Digital,Kisumu,"React, TypeScript, Node.js, PostgreSQL",132615,2026-02-28
+JOB-2731,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Flask, SQLite",101486,2026-01-09
+JOB-2732,Data Analyst,Savannah Systems,Remote,"SQL, Excel, Tableau",87128,2026-01-17
+JOB-2733,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",91156,2026-04-11
+JOB-2734,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",162712,2026-02-20
+JOB-2735,AI Automation Developer,TechCorp Africa,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",100583,2026-01-15
+JOB-2736,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",65406,2026-05-02
+JOB-2737,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",94873,2026-06-18
+JOB-2738,Full-Stack Web Developer,TechCorp Africa,Kisumu,"PHP, MySQL, WordPress",112125,2026-03-25
+JOB-2739,AI Automation Developer,CloudPeak Labs,Mombasa,"Python, Make.com, LLM APIs, Zapier",121520,2026-03-17
+JOB-2740,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",84689,2026-01-15
+JOB-2741,AI Automation Developer,Apex Innovations,Remote,"Python, Make.com, LLM APIs, Zapier",104618,2026-04-26
+JOB-2742,BI Analyst,Venture Digital,Remote,"Power BI, SQL, Excel",115445,2026-06-11
+JOB-2743,Full-Stack Web Developer,Apex Innovations,Mombasa,"React, TypeScript, Node.js, PostgreSQL",95306,2026-05-14
+JOB-2744,Data Analyst,TechCorp Africa,Nairobi (Hybrid),"Python, Pandas, SQL",78624,2026-07-16
+JOB-2745,BI Analyst,Venture Digital,Kisumu,"Tableau, SQL, Python",78794,2026-05-27
+JOB-2746,AI Automation Developer,Savannah Systems,Mombasa,"Python, FastAPI, LangChain",136408,2026-05-28
+JOB-2747,AI Automation Developer,Apex Innovations,Remote,"Python, FastAPI, LangChain",97266,2026-02-26
+JOB-2748,Full-Stack Web Developer,Venture Digital,Mombasa,"PHP, MySQL, WordPress",99335,2026-03-24
+JOB-2749,BI Analyst,Nairobi Data Solutions,Eldoret,"Power BI, SQL, Excel",65112,2026-01-12
+JOB-2750,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",217562,2026-05-20
+JOB-2751,Data Analyst,Venture Digital,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",70808,2026-06-05
+JOB-2752,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",215549,2026-02-19
+JOB-2753,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",86049,2026-02-16
+JOB-2754,AI Automation Developer,TechCorp Africa,Kisumu,"Python, FastAPI, LangChain",125270,2026-01-14
+JOB-2755,BI Analyst,Venture Digital,Kisumu,"Power BI, SQL, Excel",80166,2026-04-15
+JOB-2756,Data Analyst,Nairobi Data Solutions,Kisumu,"SQL, Excel, Tableau",70561,2026-01-06
+JOB-2757,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Flask, SQLite",71988,2026-03-23
+JOB-2758,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",122954,2026-06-26
+JOB-2759,AI Automation Developer,Savannah Systems,Mombasa,"Python, FastAPI, LangChain",102625,2026-03-30
+JOB-2760,BI Analyst,Nairobi Data Solutions,Eldoret,"Tableau, SQL, Python",87693,2026-01-22
+JOB-2761,Junior Python Developer,Savannah Systems,Mombasa,"Python, Git, PostgreSQL, FastAPI",71518,2026-01-20
+JOB-2762,BI Analyst,TechCorp Africa,Eldoret,"Power BI, Advanced Excel",94267,2026-04-21
+JOB-2763,Junior Python Developer,Venture Digital,Kisumu,"Python, Flask, SQLite",118021,2026-03-08
+JOB-2764,AI Engineer,Savannah Systems,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",214767,2026-03-11
+JOB-2765,Data Analyst,Savannah Systems,Eldoret,"Python, Pandas, SQL",78689,2026-06-06
+JOB-2766,AI Automation Developer,TechCorp Africa,Mombasa,"Python, FastAPI, LangChain",135561,2026-02-22
+JOB-2767,BI Analyst,Venture Digital,Mombasa,"Power BI, SQL, Excel",112994,2026-01-22
+JOB-2768,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",121243,2026-07-12
+JOB-2769,Data Analyst,CloudPeak Labs,Eldoret,"Python, Pandas, SQL",77200,2026-05-17
+JOB-2770,AI Automation Developer,Savannah Systems,Nairobi (Hybrid),"Python, FastAPI, LangChain",82093,2026-04-16
+JOB-2771,AI Engineer,Venture Digital,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",202289,2026-01-27
+JOB-2772,AI Engineer,Nairobi Data Solutions,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",127674,2026-03-26
+JOB-2773,Data Analyst,Apex Innovations,Eldoret,"Python, SQL, Power BI, Excel",62426,2026-03-14
+JOB-2774,BI Analyst,Nairobi Data Solutions,Mombasa,"Power BI, SQL, Excel",69138,2026-05-01
+JOB-2775,Data Analyst,Nairobi Data Solutions,Remote,"Python, SQL, Power BI, Excel",88327,2026-02-08
+JOB-2776,Data Analyst,CloudPeak Labs,Eldoret,"Python, Pandas, SQL",97887,2026-03-04
+JOB-2777,Data Analyst,TechCorp Africa,Kisumu,"Python, Pandas, SQL",65039,2026-02-03
+JOB-2778,BI Analyst,CloudPeak Labs,Remote,"Power BI, Advanced Excel",118053,2026-02-27
+JOB-2779,Data Analyst,Savannah Systems,Remote,"SQL, Excel, Tableau",86249,2026-03-23
+JOB-2780,AI Engineer,Savannah Systems,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",163326,2026-03-18
+JOB-2781,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",217088,2026-04-30
+JOB-2782,BI Analyst,Venture Digital,Mombasa,"Tableau, SQL, Python",81873,2026-03-14
+JOB-2783,Full-Stack Web Developer,Venture Digital,Mombasa,"React, TypeScript, Node.js, PostgreSQL",91678,2026-04-23
+JOB-2784,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Python, FastAPI, LangChain",98257,2026-02-25
+JOB-2785,BI Analyst,CloudPeak Labs,Remote,"Power BI, SQL, Excel",85025,2026-04-17
+JOB-2786,BI Analyst,Apex Innovations,Remote,"Tableau, SQL, Python",103506,2026-02-06
+JOB-2787,AI Automation Developer,Nairobi Data Solutions,Remote,"Make.com, Airtable, OpenAI API",90751,2026-05-19
+JOB-2788,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Flask, SQLite",98927,2026-05-15
+JOB-2789,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",82296,2026-02-24
+JOB-2790,BI Analyst,Venture Digital,Remote,"Power BI, SQL, Excel",66637,2026-02-07
+JOB-2791,Full-Stack Web Developer,CloudPeak Labs,Kisumu,"React, TypeScript, Node.js, PostgreSQL",110529,2026-04-02
+JOB-2792,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"React, TypeScript, Node.js, PostgreSQL",122406,2026-03-25
+JOB-2793,BI Analyst,Savannah Systems,Eldoret,"Power BI, SQL, Excel",97963,2026-05-20
+JOB-2794,AI Automation Developer,Savannah Systems,Remote,"Make.com, Airtable, OpenAI API",137620,2026-03-02
+JOB-2795,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",116390,2026-02-15
+JOB-2796,Full-Stack Web Developer,Apex Innovations,Remote,"React, TypeScript, Node.js, PostgreSQL",90721,2026-02-27
+JOB-2797,Data Analyst,TechCorp Africa,Kisumu,"Python, SQL, Power BI, Excel",60136,2026-01-06
+JOB-2798,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, Advanced Excel",65661,2026-06-18
+JOB-2799,AI Engineer,CloudPeak Labs,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",196240,2026-03-17
+JOB-2800,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",116925,2026-01-29
+JOB-2801,Full-Stack Web Developer,CloudPeak Labs,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",125799,2026-05-31
+JOB-2802,Full-Stack Web Developer,TechCorp Africa,Kisumu,"PHP, MySQL, WordPress",132828,2026-05-14
+JOB-2803,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, FastAPI, LangChain",110954,2026-06-09
+JOB-2804,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",117086,2026-04-25
+JOB-2805,AI Automation Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, FastAPI, LangChain",149166,2026-05-07
+JOB-2806,BI Analyst,Venture Digital,Eldoret,"Power BI, Advanced Excel",103396,2026-05-17
+JOB-2807,Data Analyst,Venture Digital,Nairobi (Hybrid),"Python, Pandas, SQL",95010,2026-03-15
+JOB-2808,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Flask, SQLite",100049,2026-05-21
+JOB-2809,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",132207,2026-02-17
+JOB-2810,Data Analyst,CloudPeak Labs,Kisumu,"Python, SQL, Power BI, Excel",97158,2026-05-08
+JOB-2811,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Git, PostgreSQL, FastAPI",85810,2026-01-07
+JOB-2812,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Git, PostgreSQL, FastAPI",120928,2026-03-03
+JOB-2813,Data Analyst,Savannah Systems,Nairobi (Hybrid),"Python, Pandas, SQL",92130,2026-01-29
+JOB-2814,Full-Stack Web Developer,Savannah Systems,Remote,"React, TypeScript, Node.js, PostgreSQL",111661,2026-06-05
+JOB-2815,Data Analyst,TechCorp Africa,Kisumu,"Python, SQL, Power BI, Excel",102581,2026-03-21
+JOB-2816,Data Analyst,Savannah Systems,Eldoret,"Python, Pandas, SQL",66773,2026-07-18
+JOB-2817,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",214636,2026-01-15
+JOB-2818,BI Analyst,Savannah Systems,Kisumu,"Tableau, SQL, Python",102405,2026-02-26
+JOB-2819,Junior Python Developer,Savannah Systems,Remote,"Python, Flask, SQLite",121717,2026-07-04
+JOB-2820,AI Automation Developer,Apex Innovations,Eldoret,"Python, Make.com, LLM APIs, Zapier",117548,2026-03-23
+JOB-2821,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Flask, SQLite",72382,2026-01-20
+JOB-2822,Full-Stack Web Developer,Savannah Systems,Remote,"React, TypeScript, Node.js, PostgreSQL",101946,2026-03-24
+JOB-2823,BI Analyst,Venture Digital,Mombasa,"Power BI, Advanced Excel",92197,2026-05-12
+JOB-2824,BI Analyst,Apex Innovations,Eldoret,"Power BI, Advanced Excel",92769,2026-04-17
+JOB-2825,BI Analyst,Venture Digital,Mombasa,"Tableau, SQL, Python",74277,2026-02-18
+JOB-2826,Data Analyst,Apex Innovations,Eldoret,"SQL, Excel, Tableau",104535,2026-02-17
+JOB-2827,Data Analyst,Apex Innovations,Nairobi (Hybrid),"SQL, Excel, Tableau",94660,2026-04-22
+JOB-2828,Full-Stack Web Developer,Venture Digital,Remote,"React, TypeScript, Node.js, PostgreSQL",119386,2026-07-11
+JOB-2829,AI Automation Developer,CloudPeak Labs,Mombasa,"Make.com, Airtable, OpenAI API",115931,2026-01-09
+JOB-2830,AI Automation Developer,Venture Digital,Kisumu,"Python, FastAPI, LangChain",97374,2026-05-11
+JOB-2831,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"PHP, MySQL, WordPress",119516,2026-03-03
+JOB-2832,Junior Python Developer,Apex Innovations,Remote,"Python, Git, PostgreSQL, FastAPI",122492,2026-01-11
+JOB-2833,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",160172,2026-07-06
+JOB-2834,Junior Python Developer,Venture Digital,Eldoret,"Python, Flask, SQLite",113307,2026-05-19
+JOB-2835,Data Analyst,Nairobi Data Solutions,Remote,"SQL, Excel, Tableau",66539,2026-04-25
+JOB-2836,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Flask, SQLite",98453,2026-07-14
+JOB-2837,AI Engineer,Savannah Systems,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",151709,2026-06-22
+JOB-2838,AI Automation Developer,CloudPeak Labs,Remote,"Python, FastAPI, LangChain",146458,2026-04-10
+JOB-2839,AI Engineer,Nairobi Data Solutions,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",219534,2026-05-12
+JOB-2840,AI Engineer,Apex Innovations,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",142867,2026-06-10
+JOB-2841,AI Automation Developer,TechCorp Africa,Kisumu,"Make.com, Airtable, OpenAI API",146629,2026-05-05
+JOB-2842,Full-Stack Web Developer,Savannah Systems,Kisumu,"PHP, MySQL, WordPress",108457,2026-06-25
+JOB-2843,AI Engineer,TechCorp Africa,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",136103,2026-06-06
+JOB-2844,Full-Stack Web Developer,Venture Digital,Remote,"PHP, MySQL, WordPress",90623,2026-03-16
+JOB-2845,Data Analyst,Venture Digital,Kisumu,"SQL, Excel, Tableau",95503,2026-01-27
+JOB-2846,AI Automation Developer,Apex Innovations,Mombasa,"Python, Make.com, LLM APIs, Zapier",144286,2026-04-01
+JOB-2847,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"React, TypeScript, Node.js, PostgreSQL",98386,2026-06-12
+JOB-2848,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",121067,2026-07-06
+JOB-2849,Full-Stack Web Developer,Savannah Systems,Mombasa,"PHP, MySQL, WordPress",89334,2026-02-17
+JOB-2850,Full-Stack Web Developer,Savannah Systems,Remote,"React, TypeScript, Node.js, PostgreSQL",92375,2026-04-10
+JOB-2851,BI Analyst,Nairobi Data Solutions,Mombasa,"Power BI, Advanced Excel",111287,2026-07-16
+JOB-2852,Full-Stack Web Developer,CloudPeak Labs,Remote,"React, Tailwind, FastAPI, PostgreSQL",85776,2026-03-09
+JOB-2853,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",111289,2026-03-15
+JOB-2854,Full-Stack Web Developer,Savannah Systems,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",86094,2026-06-01
+JOB-2855,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",116739,2026-07-16
+JOB-2856,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, SQL, Excel",100595,2026-02-19
+JOB-2857,AI Automation Developer,Venture Digital,Nairobi (Hybrid),"Python, FastAPI, LangChain",132691,2026-06-15
+JOB-2858,Data Analyst,Venture Digital,Mombasa,"Python, Pandas, SQL",90908,2026-05-26
+JOB-2859,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",90515,2026-05-13
+JOB-2860,Data Analyst,Savannah Systems,Nairobi (Hybrid),"Python, SQL, Power BI, Excel",89877,2026-05-30
+JOB-2861,BI Analyst,TechCorp Africa,Eldoret,"Power BI, SQL, Excel",83062,2026-04-14
+JOB-2862,AI Automation Developer,Venture Digital,Remote,"Make.com, Airtable, OpenAI API",139821,2026-05-22
+JOB-2863,Junior Python Developer,Apex Innovations,Remote,"Python, Git, PostgreSQL, FastAPI",78566,2026-02-28
+JOB-2864,BI Analyst,Apex Innovations,Eldoret,"Tableau, SQL, Python",112269,2026-05-11
+JOB-2865,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, Make.com, LLM APIs, Zapier",105380,2026-06-26
+JOB-2866,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",144519,2026-04-18
+JOB-2867,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",110351,2026-06-07
+JOB-2868,Data Analyst,Apex Innovations,Eldoret,"Python, Pandas, SQL",106223,2026-06-23
+JOB-2869,AI Engineer,Savannah Systems,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",186798,2026-07-03
+JOB-2870,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Power BI, Advanced Excel",93850,2026-02-06
+JOB-2871,Junior Python Developer,TechCorp Africa,Nairobi (Hybrid),"Python, Django, MySQL",97230,2026-04-27
+JOB-2872,AI Engineer,Venture Digital,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",125750,2026-01-12
+JOB-2873,Data Analyst,TechCorp Africa,Remote,"SQL, Excel, Tableau",85500,2026-05-27
+JOB-2874,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",203014,2026-04-18
+JOB-2875,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Flask, SQLite",102101,2026-05-18
+JOB-2876,AI Automation Developer,CloudPeak Labs,Eldoret,"Make.com, Airtable, OpenAI API",137124,2026-05-06
+JOB-2877,Data Analyst,Apex Innovations,Mombasa,"SQL, Excel, Tableau",109343,2026-05-16
+JOB-2878,Full-Stack Web Developer,Venture Digital,Eldoret,"PHP, MySQL, WordPress",111902,2026-01-28
+JOB-2879,Data Analyst,Apex Innovations,Kisumu,"Python, SQL, Power BI, Excel",76351,2026-02-05
+JOB-2880,Full-Stack Web Developer,Nairobi Data Solutions,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",113225,2026-07-11
+JOB-2881,AI Engineer,Venture Digital,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",209462,2026-01-11
+JOB-2882,AI Automation Developer,Venture Digital,Kisumu,"Python, FastAPI, LangChain",114057,2026-06-17
+JOB-2883,AI Engineer,Savannah Systems,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",199675,2026-07-09
+JOB-2884,Data Analyst,TechCorp Africa,Remote,"Python, SQL, Power BI, Excel",90134,2026-04-16
+JOB-2885,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"PHP, MySQL, WordPress",80208,2026-06-25
+JOB-2886,Junior Python Developer,Savannah Systems,Eldoret,"Python, Git, PostgreSQL, FastAPI",91902,2026-04-16
+JOB-2887,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"PHP, MySQL, WordPress",103378,2026-03-23
+JOB-2888,Full-Stack Web Developer,TechCorp Africa,Eldoret,"PHP, MySQL, WordPress",92618,2026-07-07
+JOB-2889,Data Analyst,Savannah Systems,Remote,"Python, Pandas, SQL",104739,2026-07-06
+JOB-2890,Data Analyst,Venture Digital,Kisumu,"Python, SQL, Power BI, Excel",62032,2026-05-14
+JOB-2891,BI Analyst,CloudPeak Labs,Nairobi (Hybrid),"Tableau, SQL, Python",98037,2026-04-05
+JOB-2892,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",166151,2026-01-25
+JOB-2893,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, TypeScript, Node.js, PostgreSQL",84949,2026-07-14
+JOB-2894,AI Automation Developer,Savannah Systems,Kisumu,"Python, FastAPI, LangChain",88597,2026-04-06
+JOB-2895,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"PHP, MySQL, WordPress",100805,2026-02-01
+JOB-2896,BI Analyst,Nairobi Data Solutions,Mombasa,"Power BI, Advanced Excel",72243,2026-06-26
+JOB-2897,BI Analyst,CloudPeak Labs,Kisumu,"Tableau, SQL, Python",114459,2026-03-30
+JOB-2898,Data Analyst,Venture Digital,Kisumu,"SQL, Excel, Tableau",106675,2026-05-07
+JOB-2899,AI Engineer,Apex Innovations,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",130878,2026-06-19
+JOB-2900,Junior Python Developer,TechCorp Africa,Eldoret,"Python, Git, PostgreSQL, FastAPI",70336,2026-07-01
+JOB-2901,AI Automation Developer,TechCorp Africa,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",131148,2026-01-17
+JOB-2902,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Git, PostgreSQL, FastAPI",110214,2026-06-23
+JOB-2903,BI Analyst,Nairobi Data Solutions,Mombasa,"Power BI, SQL, Excel",89486,2026-06-05
+JOB-2904,Data Analyst,CloudPeak Labs,Remote,"SQL, Excel, Tableau",93489,2026-05-25
+JOB-2905,AI Engineer,CloudPeak Labs,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",216493,2026-04-04
+JOB-2906,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Git, PostgreSQL, FastAPI",117764,2026-04-22
+JOB-2907,Data Analyst,Savannah Systems,Eldoret,"Python, Pandas, SQL",89896,2026-06-29
+JOB-2908,Junior Python Developer,Apex Innovations,Kisumu,"Python, Django, MySQL",113391,2026-06-29
+JOB-2909,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",155464,2026-07-01
+JOB-2910,Data Analyst,Apex Innovations,Mombasa,"Python, Pandas, SQL",73409,2026-01-09
+JOB-2911,AI Automation Developer,TechCorp Africa,Kisumu,"Python, FastAPI, LangChain",134200,2026-05-16
+JOB-2912,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",95826,2026-02-11
+JOB-2913,AI Engineer,Savannah Systems,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",142800,2026-06-09
+JOB-2914,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Git, PostgreSQL, FastAPI",127767,2026-05-31
+JOB-2915,AI Engineer,Venture Digital,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",210020,2026-07-11
+JOB-2916,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, SQL, Excel",85706,2026-04-25
+JOB-2917,BI Analyst,TechCorp Africa,Kisumu,"Power BI, Advanced Excel",90662,2026-04-14
+JOB-2918,BI Analyst,Apex Innovations,Mombasa,"Power BI, SQL, Excel",74221,2026-05-27
+JOB-2919,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",196918,2026-02-06
+JOB-2920,BI Analyst,Apex Innovations,Eldoret,"Tableau, SQL, Python",76939,2026-02-27
+JOB-2921,Full-Stack Web Developer,Apex Innovations,Remote,"React, TypeScript, Node.js, PostgreSQL",110944,2026-07-07
+JOB-2922,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",145954,2026-04-14
+JOB-2923,BI Analyst,Apex Innovations,Nairobi (Hybrid),"Tableau, SQL, Python",77497,2026-02-17
+JOB-2924,Data Analyst,Apex Innovations,Remote,"SQL, Excel, Tableau",104523,2026-06-04
+JOB-2925,Data Analyst,Apex Innovations,Kisumu,"Python, SQL, Power BI, Excel",100446,2026-02-03
+JOB-2926,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, SQL, Excel",74497,2026-05-28
+JOB-2927,Junior Python Developer,Savannah Systems,Mombasa,"Python, Git, PostgreSQL, FastAPI",91698,2026-07-05
+JOB-2928,BI Analyst,TechCorp Africa,Mombasa,"Power BI, SQL, Excel",109724,2026-02-13
+JOB-2929,Junior Python Developer,Nairobi Data Solutions,Remote,"Python, Django, MySQL",126451,2026-03-28
+JOB-2930,Data Analyst,Venture Digital,Nairobi (Hybrid),"SQL, Excel, Tableau",64765,2026-05-11
+JOB-2931,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",70627,2026-07-09
+JOB-2932,Full-Stack Web Developer,TechCorp Africa,Eldoret,"PHP, MySQL, WordPress",113652,2026-05-23
+JOB-2933,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Django, MySQL",95901,2026-01-25
+JOB-2934,Full-Stack Web Developer,TechCorp Africa,Remote,"React, TypeScript, Node.js, PostgreSQL",134461,2026-04-23
+JOB-2935,BI Analyst,Apex Innovations,Eldoret,"Power BI, Advanced Excel",90105,2026-05-29
+JOB-2936,AI Automation Developer,Savannah Systems,Mombasa,"Python, FastAPI, LangChain",90377,2026-03-30
+JOB-2937,AI Automation Developer,TechCorp Africa,Mombasa,"Python, Make.com, LLM APIs, Zapier",135161,2026-06-30
+JOB-2938,Full-Stack Web Developer,Savannah Systems,Kisumu,"PHP, MySQL, WordPress",95316,2026-07-16
+JOB-2939,Data Analyst,Savannah Systems,Remote,"Python, SQL, Power BI, Excel",74011,2026-02-20
+JOB-2940,AI Engineer,Savannah Systems,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",124006,2026-03-31
+JOB-2941,Full-Stack Web Developer,Savannah Systems,Kisumu,"React, TypeScript, Node.js, PostgreSQL",137901,2026-05-02
+JOB-2942,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",203639,2026-06-11
+JOB-2943,AI Automation Developer,TechCorp Africa,Eldoret,"Python, Make.com, LLM APIs, Zapier",134710,2026-01-22
+JOB-2944,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",119222,2026-07-01
+JOB-2945,Junior Python Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Flask, SQLite",111637,2026-04-09
+JOB-2946,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",134381,2026-03-31
+JOB-2947,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"PHP, MySQL, WordPress",95908,2026-01-06
+JOB-2948,BI Analyst,Venture Digital,Kisumu,"Power BI, Advanced Excel",117732,2026-01-27
+JOB-2949,Full-Stack Web Developer,TechCorp Africa,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",84275,2026-01-06
+JOB-2950,Full-Stack Web Developer,Venture Digital,Remote,"React, TypeScript, Node.js, PostgreSQL",75406,2026-06-11
+JOB-2951,Junior Python Developer,CloudPeak Labs,Remote,"Python, Flask, SQLite",111669,2026-02-28
+JOB-2952,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Git, PostgreSQL, FastAPI",75368,2026-01-14
+JOB-2953,AI Engineer,CloudPeak Labs,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",127566,2026-01-19
+JOB-2954,BI Analyst,Apex Innovations,Mombasa,"Power BI, SQL, Excel",116618,2026-05-27
+JOB-2955,AI Automation Developer,Apex Innovations,Mombasa,"Python, FastAPI, LangChain",90283,2026-04-14
+JOB-2956,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",122466,2026-02-19
+JOB-2957,Data Analyst,Savannah Systems,Eldoret,"Python, SQL, Power BI, Excel",107929,2026-05-08
+JOB-2958,AI Engineer,CloudPeak Labs,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",177530,2026-05-24
+JOB-2959,AI Engineer,Apex Innovations,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",211419,2026-04-06
+JOB-2960,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"PHP, MySQL, WordPress",103807,2026-01-24
+JOB-2961,BI Analyst,TechCorp Africa,Kisumu,"Tableau, SQL, Python",117999,2026-03-12
+JOB-2962,AI Automation Developer,Savannah Systems,Remote,"Python, Make.com, LLM APIs, Zapier",133218,2026-01-30
+JOB-2963,Junior Python Developer,Venture Digital,Remote,"Python, Flask, SQLite",108084,2026-04-27
+JOB-2964,Full-Stack Web Developer,Apex Innovations,Remote,"React, Tailwind, FastAPI, PostgreSQL",115317,2026-06-22
+JOB-2965,Full-Stack Web Developer,Venture Digital,Remote,"React, TypeScript, Node.js, PostgreSQL",126693,2026-04-18
+JOB-2966,AI Automation Developer,CloudPeak Labs,Remote,"Python, FastAPI, LangChain",130599,2026-05-02
+JOB-2967,Data Analyst,CloudPeak Labs,Remote,"SQL, Excel, Tableau",62671,2026-04-30
+JOB-2968,BI Analyst,Savannah Systems,Remote,"Power BI, Advanced Excel",69906,2026-05-25
+JOB-2969,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",121938,2026-05-13
+JOB-2970,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",203136,2026-05-30
+JOB-2971,BI Analyst,CloudPeak Labs,Mombasa,"Tableau, SQL, Python",119786,2026-05-17
+JOB-2972,AI Automation Developer,Apex Innovations,Nairobi (Hybrid),"Python, FastAPI, LangChain",105416,2026-01-23
+JOB-2973,Junior Python Developer,Savannah Systems,Kisumu,"Python, Django, MySQL",83380,2026-02-16
+JOB-2974,AI Automation Developer,Venture Digital,Nairobi (Hybrid),"Python, FastAPI, LangChain",111980,2026-04-22
+JOB-2975,Data Analyst,Nairobi Data Solutions,Remote,"Python, SQL, Power BI, Excel",88141,2026-02-27
+JOB-2976,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",197154,2026-04-26
+JOB-2977,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Django, MySQL",116602,2026-03-26
+JOB-2978,Full-Stack Web Developer,Venture Digital,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",106222,2026-07-11
+JOB-2979,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",165865,2026-02-23
+JOB-2980,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Power BI, Advanced Excel",115705,2026-07-06
+JOB-2981,Junior Python Developer,Venture Digital,Nairobi (Hybrid),"Python, Django, MySQL",95006,2026-02-17
+JOB-2982,Junior Python Developer,Apex Innovations,Eldoret,"Python, Git, PostgreSQL, FastAPI",100595,2026-05-10
+JOB-2983,Junior Python Developer,Savannah Systems,Mombasa,"Python, Django, MySQL",74686,2026-03-13
+JOB-2984,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",148202,2026-01-17
+JOB-2985,Full-Stack Web Developer,TechCorp Africa,Eldoret,"React, TypeScript, Node.js, PostgreSQL",100095,2026-03-10
+JOB-2986,Junior Python Developer,Apex Innovations,Eldoret,"Python, Flask, SQLite",96460,2026-06-24
+JOB-2987,AI Automation Developer,CloudPeak Labs,Remote,"Make.com, Airtable, OpenAI API",132347,2026-05-05
+JOB-2988,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",120283,2026-06-24
+JOB-2989,AI Engineer,Apex Innovations,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",141097,2026-01-21
+JOB-2990,Full-Stack Web Developer,Savannah Systems,Eldoret,"React, TypeScript, Node.js, PostgreSQL",88971,2026-01-25
+JOB-2991,AI Engineer,Apex Innovations,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",189855,2026-01-16
+JOB-2992,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Flask, SQLite",86428,2026-01-19
+JOB-2993,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Flask, SQLite",88293,2026-04-10
+JOB-2994,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",186467,2026-03-14
+JOB-2995,BI Analyst,Savannah Systems,Eldoret,"Power BI, Advanced Excel",101174,2026-07-04
+JOB-2996,AI Automation Developer,TechCorp Africa,Eldoret,"Python, FastAPI, LangChain",108164,2026-05-28
+JOB-2997,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",146553,2026-03-09
+JOB-2998,Full-Stack Web Developer,Apex Innovations,Remote,"React, TypeScript, Node.js, PostgreSQL",130081,2026-05-17
+JOB-2999,Junior Python Developer,Apex Innovations,Mombasa,"Python, Flask, SQLite",113485,2026-06-08
+JOB-3000,BI Analyst,TechCorp Africa,Kisumu,"Power BI, SQL, Excel",100230,2026-03-24
+JOB-3001,Full-Stack Web Developer,Nairobi Data Solutions,Mombasa,"PHP, MySQL, WordPress",124281,2026-07-13
+JOB-3002,AI Automation Developer,TechCorp Africa,Kisumu,"Make.com, Airtable, OpenAI API",83178,2026-03-29
+JOB-3003,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",106489,2026-04-21
+JOB-3004,Junior Python Developer,Apex Innovations,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",87755,2026-03-06
+JOB-3005,AI Automation Developer,CloudPeak Labs,Remote,"Make.com, Airtable, OpenAI API",101889,2026-04-16
+JOB-3006,AI Automation Developer,Apex Innovations,Mombasa,"Python, FastAPI, LangChain",121777,2026-06-20
+JOB-3007,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, Advanced Excel",67537,2026-01-27
+JOB-3008,Data Analyst,Venture Digital,Remote,"Python, SQL, Power BI, Excel",89327,2026-05-10
+JOB-3009,AI Automation Developer,Venture Digital,Eldoret,"Python, FastAPI, LangChain",142559,2026-05-05
+JOB-3010,Junior Python Developer,Apex Innovations,Remote,"Python, Git, PostgreSQL, FastAPI",111804,2026-04-15
+JOB-3011,AI Engineer,Nairobi Data Solutions,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",217999,2026-01-22
+JOB-3012,Data Analyst,Apex Innovations,Remote,"Python, Pandas, SQL",89978,2026-02-10
+JOB-3013,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Flask, SQLite",125307,2026-06-17
+JOB-3014,Data Analyst,Apex Innovations,Remote,"Python, SQL, Power BI, Excel",85097,2026-04-06
+JOB-3015,Data Analyst,Nairobi Data Solutions,Eldoret,"Python, Pandas, SQL",81057,2026-03-06
+JOB-3016,BI Analyst,Apex Innovations,Eldoret,"Tableau, SQL, Python",78210,2026-05-10
+JOB-3017,Data Analyst,Venture Digital,Remote,"Python, SQL, Power BI, Excel",101486,2026-01-12
+JOB-3018,Full-Stack Web Developer,Apex Innovations,Eldoret,"React, TypeScript, Node.js, PostgreSQL",120926,2026-01-24
+JOB-3019,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"PHP, MySQL, WordPress",134095,2026-05-22
+JOB-3020,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Flask, SQLite",76135,2026-07-17
+JOB-3021,AI Automation Developer,CloudPeak Labs,Eldoret,"Python, FastAPI, LangChain",123646,2026-03-21
+JOB-3022,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",102564,2026-06-13
+JOB-3023,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Make.com, Airtable, OpenAI API",137823,2026-04-19
+JOB-3024,BI Analyst,Savannah Systems,Kisumu,"Power BI, SQL, Excel",70581,2026-07-17
+JOB-3025,AI Automation Developer,TechCorp Africa,Kisumu,"Make.com, Airtable, OpenAI API",105256,2026-02-23
+JOB-3026,AI Automation Developer,Nairobi Data Solutions,Kisumu,"Python, Make.com, LLM APIs, Zapier",116634,2026-04-26
+JOB-3027,BI Analyst,Venture Digital,Mombasa,"Power BI, SQL, Excel",99036,2026-01-31
+JOB-3028,BI Analyst,TechCorp Africa,Eldoret,"Power BI, Advanced Excel",102997,2026-07-01
+JOB-3029,AI Engineer,CloudPeak Labs,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",163298,2026-05-13
+JOB-3030,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"Python, Pandas, SQL",80245,2026-07-13
+JOB-3031,Full-Stack Web Developer,CloudPeak Labs,Eldoret,"React, Tailwind, FastAPI, PostgreSQL",90960,2026-03-13
+JOB-3032,Data Analyst,Apex Innovations,Eldoret,"Python, Pandas, SQL",67754,2026-06-16
+JOB-3033,AI Engineer,Savannah Systems,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",215961,2026-01-16
+JOB-3034,BI Analyst,Apex Innovations,Mombasa,"Power BI, SQL, Excel",85350,2026-02-27
+JOB-3035,Full-Stack Web Developer,TechCorp Africa,Nairobi (Hybrid),"PHP, MySQL, WordPress",103572,2026-03-25
+JOB-3036,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",167234,2026-07-07
+JOB-3037,BI Analyst,CloudPeak Labs,Mombasa,"Power BI, SQL, Excel",100912,2026-06-16
+JOB-3038,AI Automation Developer,Savannah Systems,Mombasa,"Python, FastAPI, LangChain",87130,2026-06-22
+JOB-3039,BI Analyst,CloudPeak Labs,Kisumu,"Power BI, SQL, Excel",111165,2026-02-21
+JOB-3040,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",95423,2026-07-19
+JOB-3041,Junior Python Developer,Nairobi Data Solutions,Mombasa,"Python, Flask, SQLite",114950,2026-02-12
+JOB-3042,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",94183,2026-02-08
+JOB-3043,BI Analyst,Apex Innovations,Mombasa,"Tableau, SQL, Python",111121,2026-06-04
+JOB-3044,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",117498,2026-07-11
+JOB-3045,AI Engineer,Venture Digital,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",210025,2026-03-06
+JOB-3046,BI Analyst,Savannah Systems,Eldoret,"Tableau, SQL, Python",83350,2026-04-30
+JOB-3047,BI Analyst,CloudPeak Labs,Eldoret,"Power BI, SQL, Excel",97651,2026-06-03
+JOB-3048,AI Engineer,Venture Digital,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",197362,2026-04-27
+JOB-3049,Full-Stack Web Developer,Venture Digital,Kisumu,"React, TypeScript, Node.js, PostgreSQL",100868,2026-03-30
+JOB-3050,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"PHP, MySQL, WordPress",103931,2026-03-16
+JOB-3051,Data Analyst,Venture Digital,Remote,"Python, Pandas, SQL",90133,2026-06-22
+JOB-3052,Junior Python Developer,Apex Innovations,Mombasa,"Python, Django, MySQL",127656,2026-01-26
+JOB-3053,Data Analyst,Venture Digital,Kisumu,"Python, Pandas, SQL",67008,2026-06-13
+JOB-3054,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",140827,2026-01-17
+JOB-3055,BI Analyst,Venture Digital,Eldoret,"Power BI, SQL, Excel",86164,2026-03-20
+JOB-3056,AI Engineer,TechCorp Africa,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",147241,2026-02-16
+JOB-3057,Full-Stack Web Developer,Venture Digital,Eldoret,"PHP, MySQL, WordPress",136861,2026-03-05
+JOB-3058,Data Analyst,Nairobi Data Solutions,Nairobi (Hybrid),"SQL, Excel, Tableau",91728,2026-06-18
+JOB-3059,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Django, MySQL",91999,2026-05-05
+JOB-3060,Junior Python Developer,Venture Digital,Mombasa,"Python, Git, PostgreSQL, FastAPI",105328,2026-06-30
+JOB-3061,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Python, Make.com, LLM APIs, Zapier",97027,2026-06-20
+JOB-3062,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",130310,2026-06-27
+JOB-3063,Data Analyst,CloudPeak Labs,Mombasa,"Python, SQL, Power BI, Excel",77303,2026-02-05
+JOB-3064,Junior Python Developer,Apex Innovations,Mombasa,"Python, Django, MySQL",108170,2026-02-01
+JOB-3065,AI Engineer,TechCorp Africa,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",120507,2026-06-06
+JOB-3066,BI Analyst,Savannah Systems,Mombasa,"Power BI, Advanced Excel",95979,2026-06-14
+JOB-3067,Data Analyst,Venture Digital,Remote,"Python, Pandas, SQL",75848,2026-05-12
+JOB-3068,AI Engineer,Venture Digital,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",191947,2026-02-05
+JOB-3069,Junior Python Developer,Nairobi Data Solutions,Kisumu,"Python, Django, MySQL",104246,2026-01-01
+JOB-3070,Junior Python Developer,Nairobi Data Solutions,Remote,"Python, Git, PostgreSQL, FastAPI",76533,2026-03-11
+JOB-3071,AI Automation Developer,Venture Digital,Mombasa,"Python, Make.com, LLM APIs, Zapier",87933,2026-04-11
+JOB-3072,AI Engineer,TechCorp Africa,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",126089,2026-01-12
+JOB-3073,AI Engineer,Venture Digital,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",153672,2026-05-29
+JOB-3074,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",114493,2026-04-27
+JOB-3075,Junior Python Developer,Apex Innovations,Kisumu,"Python, Flask, SQLite",94849,2026-01-03
+JOB-3076,BI Analyst,Nairobi Data Solutions,Eldoret,"Tableau, SQL, Python",103308,2026-07-05
+JOB-3077,Data Analyst,Apex Innovations,Mombasa,"Python, Pandas, SQL",91097,2026-01-11
+JOB-3078,AI Automation Developer,Savannah Systems,Remote,"Python, Make.com, LLM APIs, Zapier",109793,2026-04-03
+JOB-3079,AI Engineer,Nairobi Data Solutions,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",204101,2026-06-19
+JOB-3080,Data Analyst,TechCorp Africa,Kisumu,"Python, Pandas, SQL",98650,2026-05-24
+JOB-3081,AI Engineer,Apex Innovations,Eldoret,"Python, PyTorch, LangChain, OpenAI API, FastAPI",162614,2026-06-26
+JOB-3082,Data Analyst,Nairobi Data Solutions,Kisumu,"SQL, Excel, Tableau",66559,2026-07-16
+JOB-3083,Full-Stack Web Developer,Nairobi Data Solutions,Kisumu,"React, Tailwind, FastAPI, PostgreSQL",125505,2026-02-08
+JOB-3084,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Django, MySQL",75506,2026-03-24
+JOB-3085,Junior Python Developer,Apex Innovations,Kisumu,"Python, Django, MySQL",78226,2026-01-06
+JOB-3086,AI Automation Developer,Venture Digital,Kisumu,"Python, Make.com, LLM APIs, Zapier",89095,2026-01-08
+JOB-3087,Junior Python Developer,Apex Innovations,Eldoret,"Python, Django, MySQL",99122,2026-02-14
+JOB-3088,Full-Stack Web Developer,Savannah Systems,Nairobi (Hybrid),"PHP, MySQL, WordPress",131652,2026-03-12
+JOB-3089,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",164439,2026-04-23
+JOB-3090,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"PHP, MySQL, WordPress",84706,2026-04-20
+JOB-3091,Data Analyst,TechCorp Africa,Remote,"Python, SQL, Power BI, Excel",88112,2026-07-07
+JOB-3092,Junior Python Developer,Venture Digital,Nairobi (Hybrid),"Python, Git, PostgreSQL, FastAPI",106630,2026-06-20
+JOB-3093,AI Engineer,CloudPeak Labs,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",158417,2026-07-09
+JOB-3094,Full-Stack Web Developer,Savannah Systems,Eldoret,"PHP, MySQL, WordPress",123442,2026-07-07
+JOB-3095,Data Analyst,Apex Innovations,Mombasa,"Python, Pandas, SQL",106751,2026-04-21
+JOB-3096,Data Analyst,Apex Innovations,Eldoret,"Python, SQL, Power BI, Excel",67235,2026-02-15
+JOB-3097,Data Analyst,Nairobi Data Solutions,Mombasa,"SQL, Excel, Tableau",101863,2026-01-06
+JOB-3098,AI Engineer,CloudPeak Labs,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",168664,2026-05-28
+JOB-3099,AI Engineer,Nairobi Data Solutions,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",205961,2026-02-14
+JOB-3100,Junior Python Developer,Apex Innovations,Kisumu,"Python, Flask, SQLite",104552,2026-07-02
+JOB-3101,BI Analyst,Savannah Systems,Mombasa,"Power BI, Advanced Excel",103196,2026-01-26
+JOB-3102,AI Engineer,Venture Digital,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",129943,2026-07-12
+JOB-3103,BI Analyst,Savannah Systems,Mombasa,"Tableau, SQL, Python",85918,2026-04-02
+JOB-3104,AI Automation Developer,Savannah Systems,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",93851,2026-05-03
+JOB-3105,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Python, Make.com, LLM APIs, Zapier",94745,2026-04-09
+JOB-3106,Junior Python Developer,Savannah Systems,Kisumu,"Python, Flask, SQLite",87750,2026-02-23
+JOB-3107,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",128876,2026-02-15
+JOB-3108,AI Automation Developer,Venture Digital,Kisumu,"Python, FastAPI, LangChain",108756,2026-06-02
+JOB-3109,Data Analyst,TechCorp Africa,Mombasa,"Python, Pandas, SQL",91658,2026-04-17
+JOB-3110,AI Engineer,CloudPeak Labs,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",125974,2026-05-29
+JOB-3111,Data Analyst,Savannah Systems,Kisumu,"SQL, Excel, Tableau",63159,2026-04-25
+JOB-3112,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, Advanced Excel",100461,2026-04-01
+JOB-3113,Data Analyst,CloudPeak Labs,Kisumu,"Python, SQL, Power BI, Excel",100734,2026-01-21
+JOB-3114,Junior Python Developer,CloudPeak Labs,Kisumu,"Python, Git, PostgreSQL, FastAPI",84678,2026-05-28
+JOB-3115,Full-Stack Web Developer,Venture Digital,Kisumu,"React, TypeScript, Node.js, PostgreSQL",83219,2026-06-18
+JOB-3116,Junior Python Developer,TechCorp Africa,Remote,"Python, Flask, SQLite",78488,2026-05-14
+JOB-3117,BI Analyst,TechCorp Africa,Kisumu,"Tableau, SQL, Python",65901,2026-06-22
+JOB-3118,BI Analyst,Venture Digital,Remote,"Power BI, Advanced Excel",70622,2026-04-27
+JOB-3119,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",107224,2026-04-26
+JOB-3120,Full-Stack Web Developer,CloudPeak Labs,Mombasa,"PHP, MySQL, WordPress",126200,2026-06-02
+JOB-3121,Full-Stack Web Developer,TechCorp Africa,Eldoret,"PHP, MySQL, WordPress",136930,2026-03-30
+JOB-3122,Junior Python Developer,CloudPeak Labs,Mombasa,"Python, Django, MySQL",74818,2026-01-25
+JOB-3123,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",157344,2026-06-11
+JOB-3124,AI Automation Developer,Nairobi Data Solutions,Remote,"Python, Make.com, LLM APIs, Zapier",120581,2026-01-21
+JOB-3125,Junior Python Developer,Venture Digital,Nairobi (Hybrid),"Python, Django, MySQL",88982,2026-01-31
+JOB-3126,Junior Python Developer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Flask, SQLite",91435,2026-03-29
+JOB-3127,AI Automation Developer,CloudPeak Labs,Nairobi (Hybrid),"Make.com, Airtable, OpenAI API",110734,2026-01-04
+JOB-3128,Data Analyst,CloudPeak Labs,Nairobi (Hybrid),"SQL, Excel, Tableau",87856,2026-01-16
+JOB-3129,BI Analyst,TechCorp Africa,Eldoret,"Power BI, SQL, Excel",95966,2026-01-05
+JOB-3130,AI Automation Developer,Nairobi Data Solutions,Remote,"Python, Make.com, LLM APIs, Zapier",115340,2026-01-04
+JOB-3131,Junior Python Developer,CloudPeak Labs,Remote,"Python, Git, PostgreSQL, FastAPI",91598,2026-04-15
+JOB-3132,BI Analyst,Venture Digital,Nairobi (Hybrid),"Tableau, SQL, Python",115292,2026-01-11
+JOB-3133,BI Analyst,CloudPeak Labs,Kisumu,"Tableau, SQL, Python",114036,2026-06-13
+JOB-3134,Full-Stack Web Developer,Apex Innovations,Kisumu,"PHP, MySQL, WordPress",131827,2026-03-14
+JOB-3135,AI Automation Developer,Nairobi Data Solutions,Eldoret,"Make.com, Airtable, OpenAI API",122598,2026-02-09
+JOB-3136,Full-Stack Web Developer,CloudPeak Labs,Remote,"React, Tailwind, FastAPI, PostgreSQL",126396,2026-03-30
+JOB-3137,Junior Python Developer,Apex Innovations,Eldoret,"Python, Django, MySQL",115264,2026-05-10
+JOB-3138,Data Analyst,CloudPeak Labs,Remote,"Python, Pandas, SQL",60731,2026-04-16
+JOB-3139,AI Engineer,Savannah Systems,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",149265,2026-03-16
+JOB-3140,AI Engineer,Apex Innovations,Kisumu,"Python, PyTorch, LangChain, OpenAI API, FastAPI",211962,2026-07-07
+JOB-3141,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",118464,2026-07-02
+JOB-3142,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",100685,2026-04-10
+JOB-3143,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",203087,2026-04-21
+JOB-3144,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",217871,2026-03-24
+JOB-3145,Junior Python Developer,TechCorp Africa,Kisumu,"Python, Git, PostgreSQL, FastAPI",103798,2026-06-04
+JOB-3146,Junior Python Developer,Nairobi Data Solutions,Eldoret,"Python, Git, PostgreSQL, FastAPI",87297,2026-05-14
+JOB-3147,Full-Stack Web Developer,Venture Digital,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",138312,2026-06-23
+JOB-3148,BI Analyst,Nairobi Data Solutions,Mombasa,"Tableau, SQL, Python",93129,2026-01-28
+JOB-3149,BI Analyst,Savannah Systems,Kisumu,"Tableau, SQL, Python",88474,2026-03-31
+JOB-3150,Full-Stack Web Developer,Venture Digital,Mombasa,"React, Tailwind, FastAPI, PostgreSQL",117771,2026-04-22
+JOB-3151,AI Engineer,Savannah Systems,Nairobi (Hybrid),"Python, PyTorch, LangChain, OpenAI API, FastAPI",122716,2026-07-10
+JOB-3152,AI Engineer,Apex Innovations,Mombasa,"Python, PyTorch, LangChain, OpenAI API, FastAPI",181826,2026-04-14
+JOB-3153,BI Analyst,TechCorp Africa,Mombasa,"Tableau, SQL, Python",74158,2026-06-21
+JOB-3154,Data Analyst,Savannah Systems,Mombasa,"SQL, Excel, Tableau",82388,2026-06-10
+JOB-3155,Junior Python Developer,Apex Innovations,Kisumu,"Python, Git, PostgreSQL, FastAPI",124970,2026-05-07
+JOB-3156,Data Analyst,Savannah Systems,Kisumu,"Python, Pandas, SQL",93139,2026-06-24
+JOB-3157,AI Engineer,Savannah Systems,Eldoret,"Python, Vector DBs, LlamaIndex, PostgreSQL",218750,2026-04-22
+JOB-3158,Full-Stack Web Developer,CloudPeak Labs,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",113737,2026-02-19
+JOB-3159,AI Engineer,Venture Digital,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",211717,2026-01-27
+JOB-3160,Junior Python Developer,Apex Innovations,Mombasa,"Python, Flask, SQLite",117662,2026-04-15
+JOB-3161,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Git, PostgreSQL, FastAPI",93308,2026-01-01
+JOB-3162,Junior Python Developer,Venture Digital,Eldoret,"Python, Flask, SQLite",95464,2026-04-03
+JOB-3163,Junior Python Developer,Nairobi Data Solutions,Kisumu,"Python, Django, MySQL",123150,2026-07-11
+JOB-3164,Full-Stack Web Developer,TechCorp Africa,Mombasa,"PHP, MySQL, WordPress",106105,2026-04-11
+JOB-3165,AI Engineer,TechCorp Africa,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",171796,2026-07-08
+JOB-3166,Full-Stack Web Developer,Venture Digital,Mombasa,"React, TypeScript, Node.js, PostgreSQL",82951,2026-02-19
+JOB-3167,Junior Python Developer,TechCorp Africa,Mombasa,"Python, Git, PostgreSQL, FastAPI",111401,2026-05-10
+JOB-3168,AI Automation Developer,CloudPeak Labs,Remote,"Python, FastAPI, LangChain",128517,2026-03-22
+JOB-3169,Data Analyst,CloudPeak Labs,Kisumu,"Python, Pandas, SQL",87812,2026-07-16
+JOB-3170,Junior Python Developer,TechCorp Africa,Remote,"Python, Git, PostgreSQL, FastAPI",94426,2026-04-10
+JOB-3171,AI Engineer,Venture Digital,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",165212,2026-06-15
+JOB-3172,BI Analyst,Venture Digital,Nairobi (Hybrid),"Tableau, SQL, Python",91950,2026-07-12
+JOB-3173,Data Analyst,TechCorp Africa,Eldoret,"Python, SQL, Power BI, Excel",63153,2026-01-27
+JOB-3174,BI Analyst,Savannah Systems,Nairobi (Hybrid),"Tableau, SQL, Python",98896,2026-07-02
+JOB-3175,AI Automation Developer,Apex Innovations,Remote,"Make.com, Airtable, OpenAI API",84567,2026-02-25
+JOB-3176,Data Analyst,CloudPeak Labs,Remote,"SQL, Excel, Tableau",66256,2026-06-20
+JOB-3177,Full-Stack Web Developer,Nairobi Data Solutions,Nairobi (Hybrid),"React, Tailwind, FastAPI, PostgreSQL",98185,2026-05-31
+JOB-3178,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",161785,2026-07-15
+JOB-3179,BI Analyst,Nairobi Data Solutions,Remote,"Power BI, Advanced Excel",94991,2026-03-11
+JOB-3180,AI Engineer,Nairobi Data Solutions,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",159405,2026-02-18
+JOB-3181,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, Make.com, LLM APIs, Zapier",132116,2026-03-19
+JOB-3182,Data Analyst,Savannah Systems,Eldoret,"SQL, Excel, Tableau",92439,2026-06-28
+JOB-3183,AI Engineer,Apex Innovations,Mombasa,"Python, Vector DBs, LlamaIndex, PostgreSQL",149511,2026-03-06
+JOB-3184,AI Engineer,TechCorp Africa,Nairobi (Hybrid),"Python, Vector DBs, LlamaIndex, PostgreSQL",195135,2026-06-24
+JOB-3185,BI Analyst,Venture Digital,Nairobi (Hybrid),"Power BI, Advanced Excel",72995,2026-04-09
+JOB-3186,AI Engineer,Venture Digital,Kisumu,"Python, Vector DBs, LlamaIndex, PostgreSQL",198282,2026-05-06
+JOB-3187,Full-Stack Web Developer,Savannah Systems,Nairobi (Hybrid),"PHP, MySQL, WordPress",94041,2026-07-12
+JOB-3188,AI Engineer,Nairobi Data Solutions,Remote,"Python, PyTorch, LangChain, OpenAI API, FastAPI",219621,2026-05-22
+JOB-3189,Data Analyst,Venture Digital,Mombasa,"Python, Pandas, SQL",84466,2026-02-26
+JOB-3190,AI Automation Developer,Nairobi Data Solutions,Mombasa,"Python, FastAPI, LangChain",98300,2026-05-09
+JOB-3191,AI Automation Developer,CloudPeak Labs,Kisumu,"Python, FastAPI, LangChain",106532,2026-03-06
+JOB-3192,BI Analyst,TechCorp Africa,Mombasa,"Power BI, SQL, Excel",112028,2026-01-16
+JOB-3193,AI Automation Developer,Savannah Systems,Kisumu,"Python, FastAPI, LangChain",143143,2026-01-26
+JOB-3194,AI Automation Developer,TechCorp Africa,Eldoret,"Python, FastAPI, LangChain",112016,2026-05-01
+JOB-3195,BI Analyst,Apex Innovations,Kisumu,"Power BI, Advanced Excel",67155,2026-03-20
+JOB-3196,Junior Python Developer,Venture Digital,Kisumu,"Python, Flask, SQLite",83327,2026-03-12
+JOB-3197,BI Analyst,Nairobi Data Solutions,Remote,"Tableau, SQL, Python",89700,2026-03-22
+JOB-3198,Full-Stack Web Developer,Apex Innovations,Nairobi (Hybrid),"React, TypeScript, Node.js, PostgreSQL",124589,2026-02-27
+JOB-3199,AI Engineer,Savannah Systems,Remote,"Python, Vector DBs, LlamaIndex, PostgreSQL",134380,2026-04-07
+JOB-3200,Junior Python Developer,CloudPeak Labs,Eldoret,"Python, Django, MySQL",76937,2026-04-07
